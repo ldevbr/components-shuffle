@@ -1,0 +1,51 @@
+<section class="pt-11 pb-36 overflow-hidden">
+  <div class="container px-4 mx-auto">
+    <a class="inline-block mb-20" href="#">
+      <img src="nightsable-assets/logos/logo.svg" alt="">
+    </a>
+    <div class="max-w-md mx-auto">
+      <div class="text-center mx-auto">
+        <h3 class="mb-4 text-5xl text-white tracking-5xl">Let`s Get Started</h3>
+        <p class="mb-10 text-gray-300">Now create your account!</p>
+        <div class="mb-2 border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl">
+          <input class="pl-6 pr-16 py-4 text-gray-300 w-full placeholder-gray-300 outline-none bg-transparent" type="text" placeholder="Full name">
+        </div>
+        <div class="mb-2 border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl">
+          <input class="pl-6 pr-16 py-4 text-gray-300 w-full placeholder-gray-300 outline-none bg-transparent" type="text" placeholder="Enter your email">
+        </div>
+        <div class="mb-6 relative border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl">
+          <img class="absolute right-7 top-1/2 transform -translate-y-1/2" src="nightsable-assets/images/sign-in/eyeslash.svg" alt="">
+          <input class="pl-6 pr-16 py-4 text-gray-300 w-full placeholder-gray-300 outline-none bg-transparent" type="password" placeholder="Password">
+        </div>
+        <a class="block mb-10 px-14 py-4 text-center font-medium tracking-2xl border-2 border-green-400 bg-green-400 hover:bg-green-500 text-black focus:ring-4 focus:ring-green-500 focus:ring-opacity-40 rounded-full transition duration-300" href="#">Sign up</a>
+        <div class="flex flex-wrap items-center mb-8">
+          <div class="flex-1 bg-gray-900">
+            <div class="h-px"></div>
+          </div>
+          <div class="px-5 text-xs text-gray-300 font-medium">or sign up with email</div>
+          <div class="flex-1 bg-gray-900">
+            <div class="h-px"></div>
+          </div>
+        </div>
+        <div class="flex flex-wrap -1 mb-7">
+          <div class="w-full p-1">
+            <a class="p-5 flex flex-wrap justify-center bg-gray-900 hover:bg-gray-900 bg-opacity-30 hover:bg-opacity-10 rounded-full transition duration-300" href="#">
+              <div class="mr-4 inline-block">
+                <img src="nightsable-assets/images/sign-in/google.svg" alt="">
+              </div>
+              <span class="text-sm text-white font-medium">Sign up with Google</span>
+            </a>
+          </div>
+          <div class="w-full p-1">
+            <a class="p-5 flex flex-wrap justify-center bg-gray-900 hover:bg-gray-900 bg-opacity-30 hover:bg-opacity-10 rounded-full transition duration-300" href="#">
+              <div class="mr-4 inline-block">
+                <img src="nightsable-assets/images/sign-in/apple-logo.svg" alt="">
+              </div>
+              <span class="text-sm text-white font-medium">Sign up with Apple</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

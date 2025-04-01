@@ -1,0 +1,69 @@
+<section class="py-24 bg-orange-100" x-data="{ tab: 'step1' }">
+  <div class="container mx-auto px-4">
+    <h1 class="text-center text-3xl lg:text-5xl font-bold font-heading mb-4">How it works</h1>
+    <p class="text-center text-gray-600 mb-20">What steps do I need to take to join?</p>
+    <div class="flex flex-wrap mb-12">
+      <div class="w-full lg:w-1/3">
+        <a x-on:click.prevent="tab = 'step1'" href="#">
+          <div :class="{ 'border-orange-500': tab == 'step1', 'border-orange-200': tab != 'step1' }" class="px-4 pt-2 pb-7 flex items-center flex-wrap justify-center gap-4 group border-b-4 border-orange-500 hover:border-orange-500 mb-4">
+            <div :class="{ 'bg-orange-500': tab == 'step1', 'bg-orange-200': tab != 'step1' }" class="bg-orange-500 w-10 h-10 flex items-center justify-center rounded-xl text-white transition duration-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M16.8 2H14.2C11 2 9 4 9 7.2V11.25H13.44L11.37 9.18C11.22 9.03 11.15 8.84 11.15 8.65C11.15 8.46 11.22 8.27 11.37 8.12C11.66 7.83 12.14 7.83 12.43 8.12L15.78 11.47C16.07 11.76 16.07 12.24 15.78 12.53L12.43 15.88C12.14 16.17 11.66 16.17 11.37 15.88C11.08 15.59 11.08 15.11 11.37 14.82L13.44 12.75H9V16.8C9 20 11 22 14.2 22H16.79C19.99 22 21.99 20 21.99 16.8V7.2C22 4 20 2 16.8 2Z" fill="white"></path>
+                <path d="M2.75 11.25C2.34 11.25 2 11.59 2 12C2 12.41 2.34 12.75 2.75 12.75H9V11.25H2.75Z" fill="currentColor"></path>
+              </svg>
+            </div>
+            <p :class="{ 'text-black': tab == 'step1', 'text-gray-400': tab != 'step1' }" class="text-black text-lg font-semibold group-hover: group-hover:font-bold font-heading transition duration-200">Step I</p>
+          </div>
+        </a>
+      </div>
+      <div class="w-full lg:w-1/3">
+        <a x-on:click.prevent="tab = 'step2'" href="#">
+          <div :class="{ 'border-orange-500': tab == 'step2', 'border-orange-200': tab != 'step2' }" class="px-4 pt-2 pb-7 flex items-center flex-wrap justify-center gap-4 group border-b-4 border-orange-200 hover:border-orange-500 mb-4">
+            <div :class="{ 'bg-orange-500': tab == 'step2', 'bg-orange-200': tab != 'step2' }" class="bg-orange-200 group-hover:bg-orange-500 w-10 h-10 flex items-center justify-center rounded-xl text-white transition duration-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M22 4.84999V16.74C22 17.71 21.21 18.6 20.24 18.72L19.93 18.76C18.29 18.98 15.98 19.66 14.12 20.44C13.47 20.71 12.75 20.22 12.75 19.51V5.59999C12.75 5.22999 12.96 4.88999 13.29 4.70999C15.12 3.71999 17.89 2.83999 19.77 2.67999H19.83C21.03 2.67999 22 3.64999 22 4.84999Z" fill="white"></path>
+                <path d="M10.7102 4.70999C8.88023 3.71999 6.11023 2.83999 4.23023 2.67999H4.16023C2.96023 2.67999 1.99023 3.64999 1.99023 4.84999V16.74C1.99023 17.71 2.78023 18.6 3.75023 18.72L4.06023 18.76C5.70023 18.98 8.01023 19.66 9.87023 20.44C10.5202 20.71 11.2402 20.22 11.2402 19.51V5.59999C11.2402 5.21999 11.0402 4.88999 10.7102 4.70999ZM5.00023 7.73999H7.25023C7.66023 7.73999 8.00023 8.07999 8.00023 8.48999C8.00023 8.90999 7.66023 9.23999 7.25023 9.23999H5.00023C4.59023 9.23999 4.25023 8.90999 4.25023 8.48999C4.25023 8.07999 4.59023 7.73999 5.00023 7.73999ZM8.00023 12.24H5.00023C4.59023 12.24 4.25023 11.91 4.25023 11.49C4.25023 11.08 4.59023 10.74 5.00023 10.74H8.00023C8.41023 10.74 8.75023 11.08 8.75023 11.49C8.75023 11.91 8.41023 12.24 8.00023 12.24Z" fill="white"></path>
+              </svg>
+            </div>
+            <p :class="{ 'text-black': tab == 'step2', 'text-gray-400': tab != 'step2' }" class="text-black text-lg font-semibold group-hover: group-hover:font-bold font-heading transition duration-200">Step II</p>
+          </div>
+        </a>
+      </div>
+      <div class="w-full lg:w-1/3">
+        <a x-on:click.prevent="tab = 'step3'" href="#">
+          <div :class="{ 'border-orange-500': tab == 'step3', 'border-orange-200': tab != 'step3' }" class="px-4 pt-2 pb-7 flex items-center flex-wrap justify-center gap-4 group border-b-4 border-orange-200 hover:border-orange-500 mb-4">
+            <div :class="{ 'bg-orange-500': tab == 'step3', 'bg-orange-200': tab != 'step3' }" class="bg-orange-200 group-hover:bg-orange-500 w-10 h-10 flex items-center justify-center rounded-xl text-white transition duration-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M22 4.84999V16.74C22 17.71 21.21 18.6 20.24 18.72L19.93 18.76C18.29 18.98 15.98 19.66 14.12 20.44C13.47 20.71 12.75 20.22 12.75 19.51V5.59999C12.75 5.22999 12.96 4.88999 13.29 4.70999C15.12 3.71999 17.89 2.83999 19.77 2.67999H19.83C21.03 2.67999 22 3.64999 22 4.84999Z" fill="white"></path>
+                <path d="M10.7102 4.70999C8.88023 3.71999 6.11023 2.83999 4.23023 2.67999H4.16023C2.96023 2.67999 1.99023 3.64999 1.99023 4.84999V16.74C1.99023 17.71 2.78023 18.6 3.75023 18.72L4.06023 18.76C5.70023 18.98 8.01023 19.66 9.87023 20.44C10.5202 20.71 11.2402 20.22 11.2402 19.51V5.59999C11.2402 5.21999 11.0402 4.88999 10.7102 4.70999ZM5.00023 7.73999H7.25023C7.66023 7.73999 8.00023 8.07999 8.00023 8.48999C8.00023 8.90999 7.66023 9.23999 7.25023 9.23999H5.00023C4.59023 9.23999 4.25023 8.90999 4.25023 8.48999C4.25023 8.07999 4.59023 7.73999 5.00023 7.73999ZM8.00023 12.24H5.00023C4.59023 12.24 4.25023 11.91 4.25023 11.49C4.25023 11.08 4.59023 10.74 5.00023 10.74H8.00023C8.41023 10.74 8.75023 11.08 8.75023 11.49C8.75023 11.91 8.41023 12.24 8.00023 12.24Z" fill="white"></path>
+              </svg>
+            </div>
+            <p :class="{ 'text-black': tab == 'step3', 'text-gray-400': tab != 'step3' }" class="text-black text-lg font-semibold group-hover: group-hover:font-bold font-heading transition duration-200">Step III</p>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="flex flex-wrap -mx-4">
+      <div class="w-full lg:w-1/2 p-4">
+        <div :class="{ 'hidden': tab != 'step1' }" class="flex flex-col justify-center items-start h-full">
+          <h2 class="text-3xl font-bold font-heading mb-6">Join or Create Room</h2>
+          <p class="text-gray-600 text-lg mb-10 max-w-md">Join existing and ongoing rooms for focus and connection or create your personalized study space.</p>
+          <a class="w-full sm:w-auto h-14 inline-flex items-center justify-center text-center py-4 px-6 rounded-full bg-purple-900 border border-purple-700 shadow text-sm font-semibold text-white hover:bg-purple-800 focus:ring focus:ring-purple-800 transition duration-200" href="#">Sign up now</a>
+        </div>
+        <div :class="{ 'hidden': tab != 'step2' }" class="hidden flex flex-col justify-center items-start h-full">
+          <h2 class="text-3xl font-bold font-heading mb-6">Create Room</h2>
+          <p class="text-gray-600 text-lg mb-10 max-w-md">Join existing and ongoing rooms for focus and connection or create your personalized study space.</p>
+          <a class="w-full sm:w-auto h-14 inline-flex items-center justify-center text-center py-4 px-6 rounded-full bg-purple-900 border border-purple-700 shadow text-sm font-semibold text-white hover:bg-purple-800 focus:ring focus:ring-purple-800 transition duration-200" href="#">Sign up now</a>
+        </div>
+        <div :class="{ 'hidden': tab != 'step3' }" class="hidden flex flex-col justify-center items-start h-full">
+          <h2 class="text-3xl font-bold font-heading mb-6">Marketing expierience</h2>
+          <p class="text-gray-600 text-lg mb-10 max-w-md">Join existing and ongoing rooms for focus and connection or create your personalized study space.</p>
+          <a class="w-full sm:w-auto h-14 inline-flex items-center justify-center text-center py-4 px-6 rounded-full bg-purple-900 border border-purple-700 shadow text-sm font-semibold text-white hover:bg-purple-800 focus:ring focus:ring-purple-800 transition duration-200" href="#">Sign up now</a>
+        </div>
+      </div>
+      <div class="w-full lg:w-1/2 p-4">
+        <img class="w-full rounded-3xl" src="solstice-assets/images/how-it-works/picture-half-primary2.png" alt="">
+      </div>
+    </div>
+  </div>
+</section>

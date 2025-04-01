@@ -1,0 +1,17 @@
+<div class="fixed z-50 bottom-0 w-full px-4 py-6" x-data="{ open: true }" :class="{ 'hidden': !open }">
+  <div class="container mx-auto">
+    <div class="p-8 mx-auto w-full bg-white rounded-md">
+      <div class="flex flex-wrap items-start -mx-4">
+        <div class="w-full xl:w-4/6 px-4 mr-auto mb-8 xl:mb-0">
+          <div class="max-w-lg mx-auto xl:max-w-none">
+            <h4 class="font-heading text-2xl font-medium mb-2">Cookie Policy</h4>
+            <p class="text-sm leading-6">We use cookies to personalise content, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners. If you want to change your cookie setting, please see the ‘how to reject cookies' section of our . Otherwise, if you agree to our use of cookies, please continue to use our website.</p>
+          </div>
+        </div>
+        <div class="w-full xl:w-2/6 px-4">
+          <div class="max-w-lg xl:max-w-xs mx-auto xl:mr-0"><a x-on:click.prevent="open = false" class="inline-block w-full py-4 px-6 sm:px-20 mb-2 text-center font-heading font-medium text-base text-white bg-green-500 hover:bg-green-600 border border-green-500 hover:border-green-600 rounded-sm transition duration-200" href="#">Accept</a><a x-on:click.prevent="open=false" class="inline-block w-full py-4 px-6 sm:px-20 text-center font-heading font-medium text-base text-gray-900 hover:text-green-500 border border-gray-900 hover:border-green-500 rounded-sm transition duration-150" href="#">Decline</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

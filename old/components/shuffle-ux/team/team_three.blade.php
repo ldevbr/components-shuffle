@@ -1,0 +1,65 @@
+<section class="py-20">
+  <div class="container px-4 mx-auto">
+    <div class="max-w-3xl mx-auto mb-12 lg:mb-16 text-center">
+      <span class="text-sm text-gray-200 uppercase">Lorem Ipsum</span>
+      <h2 class="mt-2 mb-4 text-4xl lg:text-5xl font-bold font-heading">Lorem ipsum dolor sit amet consectutar domor at elis</h2>
+      <p class="text-lg text-gray-500 leading-loose">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque massa nibh, pulvinar vitae aliquet nec, accumsan aliquet orci.</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="w-full md:w-1/2 lg:w-1/3 p-4">
+        <div class="flex items-center justify-center bg-gray-50 py-12 rounded-lg">
+          <div class="text-center">
+            <img class="w-20 h-20 mx-auto rounded-full mb-6" src="mockup-assets/images/gray-300-avatar.png" alt="">
+            <h3 class="text-2xl font-bold font-heading">Danny Bailey</h3>
+            <p class="text-lg text-gray-500">CEO &amp; Founder</p>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 p-4">
+        <div class="flex items-center justify-center bg-gray-50 py-12 rounded-lg">
+          <div class="text-center">
+            <img class="w-20 h-20 mx-auto rounded-full mb-6" src="mockup-assets/images/gray-300-avatar.png" alt="">
+            <h3 class="text-2xl font-bold font-heading">Danny Bailey</h3>
+            <p class="text-lg text-gray-500">CEO &amp; Founder</p>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 p-4">
+        <div class="flex items-center justify-center bg-gray-50 py-12 rounded-lg">
+          <div class="text-center">
+            <img class="w-20 h-20 mx-auto rounded-full mb-6" src="mockup-assets/images/gray-300-avatar.png" alt="">
+            <h3 class="text-2xl font-bold font-heading">Danny Bailey</h3>
+            <p class="text-lg text-gray-500">CEO &amp; Founder</p>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 p-4">
+        <div class="flex items-center justify-center bg-gray-50 py-12 rounded-lg">
+          <div class="text-center">
+            <img class="w-20 h-20 mx-auto rounded-full mb-6" src="mockup-assets/images/gray-300-avatar.png" alt="">
+            <h3 class="text-2xl font-bold font-heading">Danny Bailey</h3>
+            <p class="text-lg text-gray-500">CEO &amp; Founder</p>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 p-4">
+        <div class="flex items-center justify-center bg-gray-50 py-12 rounded-lg">
+          <div class="text-center">
+            <img class="w-20 h-20 mx-auto rounded-full mb-6" src="mockup-assets/images/gray-300-avatar.png" alt="">
+            <h3 class="text-2xl font-bold font-heading">Danny Bailey</h3>
+            <p class="text-lg text-gray-500">CEO &amp; Founder</p>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 p-4">
+        <div class="flex items-center justify-center bg-gray-50 py-12 rounded-lg">
+          <div class="text-center">
+            <img class="w-20 h-20 mx-auto rounded-full mb-6" src="mockup-assets/images/gray-300-avatar.png" alt="">
+            <h3 class="text-2xl font-bold font-heading">Danny Bailey</h3>
+            <p class="text-lg text-gray-500">CEO &amp; Founder</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

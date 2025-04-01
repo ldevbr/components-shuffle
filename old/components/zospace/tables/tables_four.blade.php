@@ -1,0 +1,126 @@
+<section class="relative py-20 2xl:py-40">
+  <div class="container px-4 pb-20 mx-auto border-b border-gray-100">
+    <div class="mb-14 text-center">
+      <span class="text-lg text-blue-500 font-bold">Check of details</span>
+      <h2 class="mt-8 text-5xl font-bold font-heading">See all features</h2>
+    </div>
+    <div class="pt-20 border-t border-gray-100 overflow-x-auto overflow-y-hidden">
+      <table class="table-auto w-full mb-10">
+        <thead>
+          <tr class="text-lg text-left font-bold"><th class="pb-6"></th><th class="pb-6 pr-8">Feature 1</th><th class="pb-6 pr-8">Feature 2</th><th class="pb-6 pr-8">Feature 3</th><th class="pb-6 pr-8">Feature 4</th><th class="pb-6 pr-8">Feature 5</th></tr>
+        </thead>
+        <tbody>
+          <tr class="text-xl bg-blue-50">
+            <td class="py-5 pl-10 text-left">Number of Team Members</td>
+            <td>5</td>
+            <td>20</td>
+            <td>200+</td>
+            <td>Unlimited</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr class="text-xl">
+            <td class="py-5 pl-10 text-left">Users</td>
+            <td>3</td>
+            <td>10</td>
+            <td>50+</td>
+            <td>100+</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr class="text-xl bg-blue-50">
+            <td class="py-5 pl-10 text-left">Projects</td>
+            <td>3/mo</td>
+            <td>Unlimited</td>
+            <td>Unlimited</td>
+            <td>Unlimited</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr class="text-xl">
+            <td class="py-5 pl-10 text-left">Video chat</td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+          </tr>
+          <tr class="text-xl bg-blue-50">
+            <td class="py-5 pl-10 text-left">Realt-Time Collaboration</td>
+            <td>
+              <svg width="16" height="2" viewBox="0 0 16 2" fill="none" xmlns="http://www.w3.org/2000/svg"><line y1="1.35" x2="16" y2="1.35" stroke="#1F40FF" stroke-width="1.3"></line></svg>
+            </td>
+            <td>
+              <svg width="16" height="2" viewBox="0 0 16 2" fill="none" xmlns="http://www.w3.org/2000/svg"><line y1="1.35" x2="16" y2="1.35" stroke="#1F40FF" stroke-width="1.3"></line></svg>
+            </td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+          </tr>
+          <tr class="text-xl">
+            <td class="py-5 pl-10 text-left">Support</td>
+            <td>
+              <svg width="16" height="2" viewBox="0 0 16 2" fill="none" xmlns="http://www.w3.org/2000/svg"><line y1="1.35" x2="16" y2="1.35" stroke="#1F40FF" stroke-width="1.3"></line></svg>
+            </td>
+            <td>
+              <svg width="16" height="2" viewBox="0 0 16 2" fill="none" xmlns="http://www.w3.org/2000/svg"><line y1="1.35" x2="16" y2="1.35" stroke="#1F40FF" stroke-width="1.3"></line></svg>
+            </td>
+            <td>
+              <svg width="16" height="2" viewBox="0 0 16 2" fill="none" xmlns="http://www.w3.org/2000/svg"><line y1="1.35" x2="16" y2="1.35" stroke="#1F40FF" stroke-width="1.3"></line></svg>
+            </td>
+            <td>
+              <svg width="16" height="2" viewBox="0 0 16 2" fill="none" xmlns="http://www.w3.org/2000/svg"><line y1="1.35" x2="16" y2="1.35" stroke="#1F40FF" stroke-width="1.3"></line></svg>
+            </td>
+            <td>
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6.81671 15.0418L0 8.2251L0.90027 7.32483L6.81671 13.2413L19.0997 0.958252L20 1.85852L6.81671 15.0418Z" fill="#1F40FF"></path>
+              </svg>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="flex justify-end">
+        <div class="max-w-xs mr-8 flex items-center">
+          <p class="mr-6 text-5xl font-bold text-blue-500">
+            8
+            <span class="text-3xl">%</span>
+          </p>
+          <p class="text-lg">The tell condimentum turpis lorem</p>
+        </div>
+        <div class="max-w-xs flex items-center">
+          <p class="mr-6 text-5xl font-bold text-blue-500">20</p>
+          <p class="text-lg">A sad laoreet sit amet nec purus</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

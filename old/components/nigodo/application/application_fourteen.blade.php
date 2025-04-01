@@ -1,0 +1,26 @@
+<section class="py-26 bg-orange-200 relative overflow-hidden">
+  <img class="absolute bottom-0 md:top-0 right-0 md:w-1/3 md:h-full" src="nigodo-assets/background-elements/pattern-two-smashes-orange-right.svg" alt="">
+  <img class="absolute top-0 left-0 md:w-2/3 md:h-full" src="nigodo-assets/background-elements/pattern-dots-big-orange-left.svg" alt="">
+  <div class="container px-4 mx-auto relative">
+    <div class="flex flex-wrap items-center -mx-4">
+      <div class="w-full lg:w-1/2 px-4 mb-14 lg:mb-0">
+        <div class="max-w-xl mx-auto">
+          <span class="inline-flex mb-6 h-6 items-center justify-center text-xs font-extrabold px-2 text-indigo-900 rounded border-2 border-indigo-900 bg-green-200 uppercase shadow-sm">Application</span>
+          <h1 class="text-3xl md:text-4xl font-extrabold font-heading mb-8">Great work starts with your app</h1>
+          <p class="text-xl font-extrabold leading-7 mb-6">With our integrated CRM, project management, collaboration and invoicing capabilities, you can manage every aspect of your business in one secure platform.</p>
+          <div class="lg:flex">
+            <a class="inline-block mr-4" href="#">
+              <img src="nigodo-assets/apps/appstore.svg" alt="">
+            </a>
+            <a class="inline-block" href="#">
+              <img src="nigodo-assets/apps/google.svg" alt="">
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="w-full lg:w-1/2 px-4">
+        <img class="block mx-auto" src="nigodo-assets/apps/two-phones.svg" alt="">
+      </div>
+    </div>
+  </div>
+</section>

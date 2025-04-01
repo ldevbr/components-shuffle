@@ -1,0 +1,16 @@
+<section class="pt-16 bg-gray-50">
+  <div class="container px-4 mx-auto">
+    <div class="max-w-lg mx-auto mb-12 text-center">
+      <span class="text-sm font-semibold uppercase">
+        <span>Error</span>
+        <span class="text-green-500">404</span>
+      </span>
+      <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl mt-2 mb-6">Page not found</h2>
+      <p class="max-w-xl mx-auto text-lg leading-8 mb-10">Sorry! We are unable to find the page you are looking for</p>
+      <div class="sm:flex items-center justify-center"><a class="inline-block w-full sm:w-auto py-4 px-6 mb-4 sm:mb-0 sm:mr-4 text-center font-heading font-medium text-base text-white bg-green-500 hover:bg-green-600 border border-green-500 hover:border-green-600 rounded-sm transition duration-200" href="#">Go back to home page</a><a class="inline-block w-full sm:w-auto py-4 px-6 text-center font-heading font-medium text-base text-gray-900 hover:text-green-500 border border-gray-900 hover:border-green-500 rounded-sm transition duration-150" href="#">Try again</a></div>
+    </div>
+    <div class="max-w-4xl mx-auto">
+      <img class="block w-full h-80 rounded object-cover" src="acros-assets/images/http-codes/loupe-row.jpg" alt="">
+    </div>
+  </div>
+</section>

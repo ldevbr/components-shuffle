@@ -1,0 +1,79 @@
+<section class="py-8 bg-blueGray-50">
+  <div class="container px-4 mx-auto">
+    <div class="flex flex-wrap -mx-4 xl:-mx-8">
+      <div class="w-full sm:w-1/2 px-4 xl:px-8 mb-8 sm:mb-0">
+        <div class="h-full bg-white rounded-2xl" x-data="{ activeSlide: 1 }">
+          <div class="border-b border-gray-100">
+            <div class="px-8 pt-8 pb-12">
+              <div class="flex items-center justify-end mb-2">
+                <a class="mr-2 bg-indigo-200 p-1 rounded-full" :class="{'bg-indigo-200 p-1': activeSlide == 1, 'bg-blueGray-200 w-1 h-1': activeSlide != 1}" href="#" x-on:click.prevent="activeSlide = 1">
+                    <div :class="{'bg-indigo-600': activeSlide == 1 }" class="w-2 h-2 bg-indigo-600 rounded-full"></div>
+                </a>
+                <a class="mr-3 bg-blueGray-200 w-1 h-1 rounded-full" :class="{'bg-indigo-200 p-1': activeSlide == 2, 'bg-blueGray-200 w-1 h-1': activeSlide != 2}" href="#" x-on:click.prevent="activeSlide = 2">
+                    <div :class="{'bg-indigo-600': activeSlide == 2 }" class="w-2 h-2 bg-transparent rounded-full"></div>
+                </a>
+                <a class="mr-3 bg-blueGray-200 w-1 h-1 rounded-full" :class="{'bg-indigo-200 p-1': activeSlide == 3, 'bg-blueGray-200 w-1 h-1': activeSlide != 3}" href="#" x-on:click.prevent="activeSlide = 3">
+                    <div :class="{'bg-indigo-600': activeSlide == 3 }" class="w-2 h-2 bg-transparent rounded-full"></div>
+                </a>
+                <a class="bg-blueGray-200 w-1 h-1 rounded-full" :class="{'bg-indigo-200 p-1': activeSlide == 4, 'bg-blueGray-200 w-1 h-1': activeSlide != 4}" href="#" x-on:click.prevent="activeSlide = 4">
+                    <div :class="{'bg-indigo-600': activeSlide == 4 }" class="w-2 h-2 bg-transparent rounded-full"></div>
+                </a>
+              </div>
+              <h2 class="mb-5 text-indigo-500 font-heading font-medium">Important</h2>
+              <div class="overflow-hidden">
+                  <div :style="'transform: translateX(-' + (activeSlide - 1) * 100 + '%)'" class="mb-8 flex transition-transform duration-500 ease-in-out">
+                      <div class="flex-shrink-0 w-full">
+                          <div class="sm:max-w-xs">
+                            <h3 class="mb-4 text-3xl font-heading font-medium">Event for your team members</h3>
+                            <p class="text-darkBlueGray-400">I haretra neque non mi aliquam, finibus hart bibendum molestie suscipit.</p>
+                          </div>
+                      </div>
+                      <div class="flex-shrink-0 w-full">
+                        <div class="sm:max-w-xs">
+                          <h3 class="mb-4 text-3xl font-heading font-medium">Team Bonding Bash</h3>
+                          <p class="text-darkBlueGray-400">Vivamus in libero volutpat, consectetur nisl nec, consequat quam.</p>
+                        </div>
+                      </div>
+                      <div class="flex-shrink-0 w-full">
+                          <div class="sm:max-w-xs">
+                            <h3 class="mb-4 text-3xl font-heading font-medium">Collaborative Celebration</h3>
+                            <p class="text-darkBlueGray-400">Fusce ut odio vel felis consectetur commodo. Morbi lacinia justo et mauris ultricies.</p>
+                          </div>
+                      </div>
+                      <div class="flex-shrink-0 w-full">
+                        <div class="sm:max-w-xs">
+                          <h3 class="mb-4 text-3xl font-heading font-medium">Unity Unleashed: Team Event</h3>
+                          <p class="text-darkBlueGray-400">Integer nec eros sed sapien consequat consectetur. Phasellus euismod urna ac justo tristique.</p>
+                        </div>
+                      </div>
+                  </div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:flex lg:items-center lg:justify-between px-8 py-8">
+            <div class="mb-6 lg:mb-0">
+              <p class="text-sm mb-2 font-heading font-medium trackingr-tighter">Final Date</p>
+              <div class="inline-block px-6 py-1 leading-7 font-bold tracking-tight text-blue-500 bg-blue-50 rounded-9xl">8 Dec 2021</div>
+            </div>
+            <div class="w-full lg:max-w-max"><a class="block py-4 px-7 w-full text-lg leading-3 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Details</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="w-full sm:w-1/2 px-4 xl:px-8">
+        <div class="h-full px-8 pt-8 pb-12 bg-white rounded-2xl">
+          <div class="text-right">
+            <a class="inline-block text-blue-500 hover:text-blue-600" href="#">
+              <svg width="13" height="3" viewBox="0 0 13 3" fill="none" xmlns="http://www.w3.org/2000/svg"><circle opacity="0.8" cx="1.5" cy="1.5" r="1.5" fill="currentColor"></circle><circle opacity="0.8" cx="6.5" cy="1.5" r="1.5" fill="currentColor"></circle><circle opacity="0.8" cx="11.5" cy="1.5" r="1.5" fill="currentColor"></circle></svg>
+            </a>
+          </div>
+          <img class="mx-auto mb-10" src="uinel-assets/images/dashboard-content/people2.png" alt="">
+          <div class="flex flex-col items-center text-center">
+            <h2 class="mb-5 text-xl font-heading font-medium">Invite Member</h2>
+            <p class="mb-8 text-darkBlueGray-400 font-heading">I haretra neque non mi aliquam, finibus hart bibendum.</p>
+            <div class="w-full lg:max-w-max"><a class="block py-4 px-7 w-full text-lg leading-3 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Invite now</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

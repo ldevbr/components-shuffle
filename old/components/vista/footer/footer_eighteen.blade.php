@@ -1,0 +1,72 @@
+<section class="bg-darkBlue-900 overflow-hidden">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-wrap -m-4">
+            <div class="w-full md:w-1/2 lg:w-2/3 p-4">
+                <div class="pl-4 py-20 pr-8 lg:pr-72 md:border-r border-white border-opacity-30 h-full">
+                    <div class="flex flex-wrap justify-between gap-6 max-w-md">
+                        <ul class="flex flex-col gap-6">
+                            <li>
+                                <p class="font-heading text-white font-semibold">Product</p>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white hover:text-opacity-100 text-opacity-70 text-lg transition duration-200">Features</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white hover:text-opacity-100 text-opacity-70 text-lg transition duration-200">How it works</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white hover:text-opacity-100 text-opacity-70 text-lg transition duration-200">Pricing</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white hover:text-opacity-100 text-opacity-70 text-lg transition duration-200">FAQs</a>
+                            </li>
+                        </ul>
+                        <ul class="flex flex-col gap-6">
+                            <li>
+                                <p class="font-heading text-white font-semibold">Company</p>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white hover:text-opacity-100 text-opacity-70 text-lg transition duration-200">About</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white hover:text-opacity-100 text-opacity-70 text-lg transition duration-200">Blog</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white hover:text-opacity-100 text-opacity-70 text-lg transition duration-200">Contact</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white hover:text-opacity-100 text-opacity-70 text-lg transition duration-200">Privacy Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 lg:w-1/3 p-4">
+                <div class="sm:pl-4 xl:pl-24 sm:pr-4 py-20 h-full">
+                    <p class="font-heading text-white text-xl font-semibold mb-4">Subscribe to our newsletter</p>
+                    <form action="">
+                        <div class="rounded-full bg-white bg-opacity-5 border border-white border-opacity-10 p-1 flex items-center max-w-sm">
+                            <input class="flex-1 bg-transparent outline-none text-white placeholder-gray-300 pl-4" type="email" placeholder="Email address*">
+                            <button type="submit" class="group relative inline-block p-0.5 font-semibold overflow-hidden rounded-full shadow-blue hover:shadow-none focus:shadow-none">
+                                <div class="absolute inset-0 bg-gradient-to-b from-blue-400 to-blue-500 rounded-full"></div>
+                                <div class="relative z-50 flex items-center py-2 px-4 bg-blue-500 group-hover:bg-blue-600 group-focus:bg-blue-600 rounded-full transition duration-200">
+                                    <p class="text-white">Subscribe</p>
+                                </div>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="border-t border-white border-opacity-30 w-full">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between flex-wrap gap-4 py-10">
+                <a class="inline-block" href="#">
+                    <img class="h-8" src="vista-assets/images/logos/vista-logo.svg" alt="">
+                </a>
+                <p class="text-white text-opacity-50">© Vista. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</section>

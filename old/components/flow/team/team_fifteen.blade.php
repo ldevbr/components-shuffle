@@ -1,0 +1,116 @@
+<section class="py-12 lg:py-24">
+        <div class="container mx-auto px-4">
+            <div class="flex mb-4 items-center">
+                <svg width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="4" cy="4" r="4" fill="#BEF264"></circle>
+                </svg>                    
+                <span class="inline-block ml-2 text-sm font-medium text-teal-900">Our experts</span>                        
+            </div>
+            <div class="border-t pt-16">
+                <div class="mb-20 lg:mb-32">
+                    <h1 class="font-heading text-5xl sm:text-6xl mb-4">Meet our experts</h1>
+                    <p class="text-gray-700">Our team boasts top green energy experts, driving innovation in sustainability.</p>
+                </div>
+                <div class="mb-8 pb-8 border-b">
+                    <div class="flex flex-wrap items-center -mx-4">
+                        <div class="w-full lg:w-1/12 px-4 mb-6 lg:mb-0">
+                            <img class="block w-24 lg:w-full" src="flow-assets/team/square-avatar-1.png" alt="">
+                        </div>
+                        <div class="w-full sm:w-4/12 lg:w-3/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium">Jenny Wilson</span>
+                        </div>
+                        <div class="w-full sm:w-6/12 lg:w-6/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium text-gray-700">Senior Sustainability Consultant</span>
+                        </div>
+                        <div class="w-full sm:w-2/12 lg:w-2/12 sm:text-right px-4">
+                            <a href="#" class="inline-block text-gray-700 hover:text-lime-600">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M25.3333 4C26.0406 4 26.7189 4.28095 27.219 4.78105C27.719 5.28115 28 5.95942 28 6.66667V25.3333C28 26.0406 27.719 26.7189 27.219 27.219C26.7189 27.719 26.0406 28 25.3333 28H6.66667C5.95942 28 5.28115 27.719 4.78105 27.219C4.28095 26.7189 4 26.0406 4 25.3333V6.66667C4 5.95942 4.28095 5.28115 4.78105 4.78105C5.28115 4.28095 5.95942 4 6.66667 4H25.3333ZM24.6667 24.6667V17.6C24.6667 16.4472 24.2087 15.3416 23.3936 14.5264C22.5784 13.7113 21.4728 13.2533 20.32 13.2533C19.1867 13.2533 17.8667 13.9467 17.2267 14.9867V13.5067H13.5067V24.6667H17.2267V18.0933C17.2267 17.0667 18.0533 16.2267 19.08 16.2267C19.5751 16.2267 20.0499 16.4233 20.3999 16.7734C20.75 17.1235 20.9467 17.5983 20.9467 18.0933V24.6667H24.6667ZM9.17333 11.4133C9.76742 11.4133 10.3372 11.1773 10.7573 10.7573C11.1773 10.3372 11.4133 9.76742 11.4133 9.17333C11.4133 7.93333 10.4133 6.92 9.17333 6.92C8.57571 6.92 8.00257 7.1574 7.57999 7.57999C7.1574 8.00257 6.92 8.57571 6.92 9.17333C6.92 10.4133 7.93333 11.4133 9.17333 11.4133ZM11.0267 24.6667V13.5067H7.33333V24.6667H11.0267Z" fill="currentColor"></path>
+                                </svg>                                
+                            </a>
+                        </div>
+                    </div>
+                 </div>
+                 <div class="mb-8 pb-8 border-b">
+                    <div class="flex flex-wrap items-center -mx-4">
+                        <div class="w-full lg:w-1/12 px-4 mb-6 lg:mb-0">
+                            <img class="block w-24 lg:w-full" src="flow-assets/team/square-avatar-2.png" alt="">
+                        </div>
+                        <div class="w-full sm:w-4/12 lg:w-3/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium">Cameron Williamson</span>
+                        </div>
+                        <div class="w-full sm:w-6/12 lg:w-6/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium text-gray-700">Senior Sustainability Consultant</span>
+                        </div>
+                        <div class="w-full sm:w-2/12 lg:w-2/12 sm:text-right px-4">
+                            <a href="#" class="inline-block text-gray-700 hover:text-lime-600">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M25.3333 4C26.0406 4 26.7189 4.28095 27.219 4.78105C27.719 5.28115 28 5.95942 28 6.66667V25.3333C28 26.0406 27.719 26.7189 27.219 27.219C26.7189 27.719 26.0406 28 25.3333 28H6.66667C5.95942 28 5.28115 27.719 4.78105 27.219C4.28095 26.7189 4 26.0406 4 25.3333V6.66667C4 5.95942 4.28095 5.28115 4.78105 4.78105C5.28115 4.28095 5.95942 4 6.66667 4H25.3333ZM24.6667 24.6667V17.6C24.6667 16.4472 24.2087 15.3416 23.3936 14.5264C22.5784 13.7113 21.4728 13.2533 20.32 13.2533C19.1867 13.2533 17.8667 13.9467 17.2267 14.9867V13.5067H13.5067V24.6667H17.2267V18.0933C17.2267 17.0667 18.0533 16.2267 19.08 16.2267C19.5751 16.2267 20.0499 16.4233 20.3999 16.7734C20.75 17.1235 20.9467 17.5983 20.9467 18.0933V24.6667H24.6667ZM9.17333 11.4133C9.76742 11.4133 10.3372 11.1773 10.7573 10.7573C11.1773 10.3372 11.4133 9.76742 11.4133 9.17333C11.4133 7.93333 10.4133 6.92 9.17333 6.92C8.57571 6.92 8.00257 7.1574 7.57999 7.57999C7.1574 8.00257 6.92 8.57571 6.92 9.17333C6.92 10.4133 7.93333 11.4133 9.17333 11.4133ZM11.0267 24.6667V13.5067H7.33333V24.6667H11.0267Z" fill="currentColor"></path>
+                                </svg>                                
+                            </a>
+                        </div>
+                    </div>
+                 </div>
+                 <div class="mb-8 pb-8 border-b">
+                    <div class="flex flex-wrap items-center -mx-4">
+                        <div class="w-full lg:w-1/12 px-4 mb-6 lg:mb-0">
+                            <img class="block w-24 lg:w-full" src="flow-assets/team/square-avatar-3.png" alt="">
+                        </div>
+                        <div class="w-full sm:w-4/12 lg:w-3/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium">Courtney Henry</span>
+                        </div>
+                        <div class="w-full sm:w-6/12 lg:w-6/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium text-gray-700">Energy Analysts</span>
+                        </div>
+                        <div class="w-full sm:w-2/12 lg:w-2/12 sm:text-right px-4">
+                            <a href="#" class="inline-block text-gray-700 hover:text-lime-600">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M25.3333 4C26.0406 4 26.7189 4.28095 27.219 4.78105C27.719 5.28115 28 5.95942 28 6.66667V25.3333C28 26.0406 27.719 26.7189 27.219 27.219C26.7189 27.719 26.0406 28 25.3333 28H6.66667C5.95942 28 5.28115 27.719 4.78105 27.219C4.28095 26.7189 4 26.0406 4 25.3333V6.66667C4 5.95942 4.28095 5.28115 4.78105 4.78105C5.28115 4.28095 5.95942 4 6.66667 4H25.3333ZM24.6667 24.6667V17.6C24.6667 16.4472 24.2087 15.3416 23.3936 14.5264C22.5784 13.7113 21.4728 13.2533 20.32 13.2533C19.1867 13.2533 17.8667 13.9467 17.2267 14.9867V13.5067H13.5067V24.6667H17.2267V18.0933C17.2267 17.0667 18.0533 16.2267 19.08 16.2267C19.5751 16.2267 20.0499 16.4233 20.3999 16.7734C20.75 17.1235 20.9467 17.5983 20.9467 18.0933V24.6667H24.6667ZM9.17333 11.4133C9.76742 11.4133 10.3372 11.1773 10.7573 10.7573C11.1773 10.3372 11.4133 9.76742 11.4133 9.17333C11.4133 7.93333 10.4133 6.92 9.17333 6.92C8.57571 6.92 8.00257 7.1574 7.57999 7.57999C7.1574 8.00257 6.92 8.57571 6.92 9.17333C6.92 10.4133 7.93333 11.4133 9.17333 11.4133ZM11.0267 24.6667V13.5067H7.33333V24.6667H11.0267Z" fill="currentColor"></path>
+                                </svg>                                
+                            </a>
+                        </div>
+                    </div>
+                 </div>
+                 <div class="mb-8 pb-8 border-b">
+                    <div class="flex flex-wrap items-center -mx-4">
+                        <div class="w-full lg:w-1/12 px-4 mb-6 lg:mb-0">
+                            <img class="block w-24 lg:w-full" src="flow-assets/team/square-avatar-4.png" alt="">
+                        </div>
+                        <div class="w-full sm:w-4/12 lg:w-3/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium">Dianne Russell</span>
+                        </div>
+                        <div class="w-full sm:w-6/12 lg:w-6/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium text-gray-700">Senior Renewable Energy Engineer</span>
+                        </div>
+                        <div class="w-full sm:w-2/12 lg:w-2/12 sm:text-right px-4">
+                            <a href="#" class="inline-block text-gray-700 hover:text-lime-600">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M25.3333 4C26.0406 4 26.7189 4.28095 27.219 4.78105C27.719 5.28115 28 5.95942 28 6.66667V25.3333C28 26.0406 27.719 26.7189 27.219 27.219C26.7189 27.719 26.0406 28 25.3333 28H6.66667C5.95942 28 5.28115 27.719 4.78105 27.219C4.28095 26.7189 4 26.0406 4 25.3333V6.66667C4 5.95942 4.28095 5.28115 4.78105 4.78105C5.28115 4.28095 5.95942 4 6.66667 4H25.3333ZM24.6667 24.6667V17.6C24.6667 16.4472 24.2087 15.3416 23.3936 14.5264C22.5784 13.7113 21.4728 13.2533 20.32 13.2533C19.1867 13.2533 17.8667 13.9467 17.2267 14.9867V13.5067H13.5067V24.6667H17.2267V18.0933C17.2267 17.0667 18.0533 16.2267 19.08 16.2267C19.5751 16.2267 20.0499 16.4233 20.3999 16.7734C20.75 17.1235 20.9467 17.5983 20.9467 18.0933V24.6667H24.6667ZM9.17333 11.4133C9.76742 11.4133 10.3372 11.1773 10.7573 10.7573C11.1773 10.3372 11.4133 9.76742 11.4133 9.17333C11.4133 7.93333 10.4133 6.92 9.17333 6.92C8.57571 6.92 8.00257 7.1574 7.57999 7.57999C7.1574 8.00257 6.92 8.57571 6.92 9.17333C6.92 10.4133 7.93333 11.4133 9.17333 11.4133ZM11.0267 24.6667V13.5067H7.33333V24.6667H11.0267Z" fill="currentColor"></path>
+                                </svg>                                
+                            </a>
+                        </div>
+                    </div>
+                 </div>
+                 <div class="pb-8 border-b">
+                    <div class="flex flex-wrap items-center -mx-4">
+                        <div class="w-full lg:w-1/12 px-4 mb-6 lg:mb-0">
+                            <img class="block w-24 lg:w-full" src="flow-assets/team/square-avatar-5.png" alt="">
+                        </div>
+                        <div class="w-full sm:w-4/12 lg:w-3/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium">Brooklyn Simmons</span>
+                        </div>
+                        <div class="w-full sm:w-6/12 lg:w-6/12 px-4 mb-4 sm:mb-0">
+                            <span class="text-2xl font-medium text-gray-700">Renewable Energy Engineer</span>
+                        </div>
+                        <div class="w-full sm:w-2/12 lg:w-2/12 sm:text-right px-4">
+                            <a href="#" class="inline-block text-gray-700 hover:text-lime-600">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M25.3333 4C26.0406 4 26.7189 4.28095 27.219 4.78105C27.719 5.28115 28 5.95942 28 6.66667V25.3333C28 26.0406 27.719 26.7189 27.219 27.219C26.7189 27.719 26.0406 28 25.3333 28H6.66667C5.95942 28 5.28115 27.719 4.78105 27.219C4.28095 26.7189 4 26.0406 4 25.3333V6.66667C4 5.95942 4.28095 5.28115 4.78105 4.78105C5.28115 4.28095 5.95942 4 6.66667 4H25.3333ZM24.6667 24.6667V17.6C24.6667 16.4472 24.2087 15.3416 23.3936 14.5264C22.5784 13.7113 21.4728 13.2533 20.32 13.2533C19.1867 13.2533 17.8667 13.9467 17.2267 14.9867V13.5067H13.5067V24.6667H17.2267V18.0933C17.2267 17.0667 18.0533 16.2267 19.08 16.2267C19.5751 16.2267 20.0499 16.4233 20.3999 16.7734C20.75 17.1235 20.9467 17.5983 20.9467 18.0933V24.6667H24.6667ZM9.17333 11.4133C9.76742 11.4133 10.3372 11.1773 10.7573 10.7573C11.1773 10.3372 11.4133 9.76742 11.4133 9.17333C11.4133 7.93333 10.4133 6.92 9.17333 6.92C8.57571 6.92 8.00257 7.1574 7.57999 7.57999C7.1574 8.00257 6.92 8.57571 6.92 9.17333C6.92 10.4133 7.93333 11.4133 9.17333 11.4133ZM11.0267 24.6667V13.5067H7.33333V24.6667H11.0267Z" fill="currentColor"></path>
+                                </svg>                                
+                            </a>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </section>

@@ -1,0 +1,9 @@
+<section class="pt-8 px-6 bg-white" x-data="{ tab: ''}" x-init="tab = $refs.tab1.textContent">
+  <h2 class="mb-4 text-2xl font-bold">Project Name</h2>
+  <div class="flex flex-wrap text-sm text-center">
+    <a x-ref="tab1" x-on:click.prevent="tab = $refs.tab1.textContent" :class="{ 'text-indigo-500 border-indigo-500': tab == $refs.tab1.textContent, 'text-gray-300 hover:border-gray-300 border-transparent': tab != $refs.tab1.textContent }" class="inline-block w-full md:w-1/2 lg:w-auto mb-4 lg:mb-0 px-4 pb-2 border-b-2 border-indigo-500 text-indigo-500" href="#">General</a>
+    <a x-ref="tab2" x-on:click.prevent="tab = $refs.tab2.textContent" :class="{ 'text-indigo-500 border-indigo-500': tab == $refs.tab2.textContent, 'text-gray-300 border-transparent': tab != $refs.tab2.textContent }" class="inline-block w-full md:w-1/2 lg:w-auto mb-4 lg:mb-0 px-4 pb-2 text-gray-300 border-b-2 border-transparent hover:border-gray-300" href="#">Customers</a>
+    <a x-ref="tab3" x-on:click.prevent="tab = $refs.tab3.textContent" :class="{ 'text-indigo-500 border-indigo-500': tab == $refs.tab3.textContent, 'text-gray-300 border-transparent': tab != $refs.tab3.textContent }" class="inline-block w-full md:w-1/2 lg:w-auto mb-4 lg:mb-0 px-4 pb-2 text-gray-300 border-b-2 border-transparent hover:border-gray-300" href="#">Sales</a>
+    <a x-ref="tab4" x-on:click.prevent="tab = $refs.tab4.textContent" :class="{ 'text-indigo-500 border-indigo-500': tab == $refs.tab4.textContent, 'text-gray-300 border-transparent': tab != $refs.tab4.textContent }" class="inline-block w-full md:w-1/2 lg:w-auto px-4 pb-2 text-gray-300 border-b-2 border-transparent hover:border-gray-300" href="#">Returns</a>
+  </div>
+</section>

@@ -1,0 +1,45 @@
+<section class="py-26 bg-white relative overflow-hidden">
+  <img class="absolute top-0 md:h-full left-0 md:w-3/5" src="nigodo-assets/background-elements/pattern-dots-2-indigo-light-left.svg" alt="">
+  <img class="absolute bottom-0 md:h-full right-0" src="nigodo-assets/background-elements/pattern-two-smashes-indigo-light-right.svg" alt="">
+  <div class="container px-4 mx-auto relative">
+    <div class="max-w-3xl mx-auto text-center mb-16">
+      <span class="text-lg font-extrabold text-indigo-500">Section label</span>
+      <h1 class="text-3xl md:text-4xl font-extrabold font-heading mt-4 mb-6">We believe in the power of data</h1>
+      <p class="text-xl font-extrabold leading-8">Nigodo is the only business platform that lets you run your business on one platform, seamlessly across all digital channels.</p>
+    </div>
+    <div class="flex flex-wrap -mx-4 -mb-8">
+      <div class="w-full md:w-1/2 lg:w-1/4 px-4 mb-8">
+        <div class="flex items-center justify-center h-44 p-6 bg-white border-3 border-indigo-900 rounded-2xl shadow-md text-center">
+          <div>
+            <h3 class="text-3xl sm:text-4xl font-extrabold mb-3">235.000</h3>
+            <h4 class="text-xl font-extrabold">Projects completed</h4>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/4 px-4 mb-8">
+        <div class="flex items-center justify-center h-44 p-6 bg-white border-3 border-indigo-900 rounded-2xl shadow-md text-center">
+          <div>
+            <h3 class="text-3xl sm:text-4xl font-extrabold mb-3">$10M</h3>
+            <h4 class="text-xl font-extrabold">APR</h4>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/4 px-4 mb-8">
+        <div class="flex items-center justify-center h-44 p-6 bg-white border-3 border-indigo-900 rounded-2xl shadow-md text-center">
+          <div>
+            <h3 class="text-3xl sm:text-4xl font-extrabold mb-3">+50.000</h3>
+            <h4 class="text-xl font-extrabold">Hours saved annually</h4>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/4 px-4 mb-8">
+        <div class="flex items-center justify-center h-44 p-6 bg-white border-3 border-indigo-900 rounded-2xl shadow-md text-center">
+          <div>
+            <h3 class="text-3xl sm:text-4xl font-extrabold mb-3">3.500</h3>
+            <h4 class="text-xl font-extrabold">Unique users</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

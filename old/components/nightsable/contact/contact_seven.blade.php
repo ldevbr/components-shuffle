@@ -1,0 +1,45 @@
+<section class="py-24 overflow-hidden">
+  <div class="container px-4 mx-auto">
+    <div class="flex flex-wrap -m-8">
+      <div class="w-full md:w-1/2 p-8">
+        <div class="md:max-w-md">
+          <span class="inline-block mb-4 text-sm text-green-400 font-medium tracking-tighter">Nightsable Card</span>
+          <h2 class="font-heading mb-8 text-7xl lg:text-8xl text-white tracking-7xl lg:tracking-8xl">Let`s work together!</h2>
+          <p class="mb-8 text-gray-300">Let us help you become even greater at what you do. Fill out the following form and we will get back to you in the next 24 hours</p>
+          <div class="mb-4 border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl">
+            <input class="pl-6 pr-16 py-4 text-gray-300 w-full placeholder-gray-300 outline-none bg-transparent" type="text" placeholder="First name">
+          </div>
+          <div class="mb-4 border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl">
+            <input class="pl-6 pr-16 py-4 text-gray-300 w-full placeholder-gray-300 outline-none bg-transparent" type="text" placeholder="Last Name">
+          </div>
+          <div class="mb-4 border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl">
+            <input class="pl-6 pr-16 py-4 text-gray-300 w-full placeholder-gray-300 outline-none bg-transparent" type="text" placeholder="E-mail">
+          </div>
+          <div class="mb-4 border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl">
+            <input class="pl-6 pr-16 py-4 text-gray-300 w-full placeholder-gray-300 outline-none bg-transparent" type="text" placeholder="Company">
+          </div>
+          <div class="mb-4 border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl">
+            <div class="relative overflow-hidden rounded-3xl">
+              <select class="appearance-none pl-6 pr-16 py-4 text-gray-300 w-full placeholder-gray-300 outline-none bg-transparent" type="text" placeholder="Company">
+                <option hidden="">What can we help you with?</option>
+                <option>Poland</option>
+                <option>Norway</option>
+                <option>France</option>
+              </select>
+              <svg class="absolute right-8 top-1/2 transform -translate-y-1/2" width="16" height="9" viewBox="0 0 16 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.6004 1.4585L9.16706 6.89183C8.52539 7.5335 7.47539 7.5335 6.83372 6.89183L1.40039 1.4585" stroke="white" stroke-width="1.66667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </div>
+          </div>
+          <textarea class="mb-3 w-full px-6 py-4 text-gray-300 placeholder-gray-300 bg-transparent border border-gray-900 focus-within:border-white overflow-hidden rounded-3xl resize-none" placeholder="Message" rows="9"></textarea>
+          <div class="flex flex-wrap justify-end">
+            <div class="w-auto"><a class="inline-block px-14 py-4 text-center font-medium tracking-2xl border-2 border-green-400 bg-green-400 hover:bg-green-500 text-black focus:ring-4 focus:ring-green-500 focus:ring-opacity-40 rounded-full transition duration-300" href="#">Messge</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 p-8">
+        <img class="rounded-5xl mx-auto md:mr-0" src="nightsable-assets/images/contact/googlemap.png" alt="">
+      </div>
+    </div>
+  </div>
+</section>

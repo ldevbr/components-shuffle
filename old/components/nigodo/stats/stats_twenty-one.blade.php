@@ -1,0 +1,55 @@
+<section class="py-26 bg-orange-200 relative overflow-hidden">
+  <img class="absolute top-0 left-0 w-full md:h-full" src="nigodo-assets/background-elements/pattern-center-dots-orange.svg" alt="">
+  <div class="container px-4 mx-auto relative">
+    <div class="max-w-3xl mx-auto text-center mb-16">
+      <span class="text-lg font-extrabold text-orange-500">Section label</span>
+      <h1 class="text-3xl md:text-4xl font-extrabold font-heading mt-4 mb-6">We believe in the power of data</h1>
+      <p class="text-xl font-extrabold leading-8">Nigodo is the only business platform that lets you run your business on one platform, seamlessly across all digital channels.</p>
+    </div>
+    <div class="flex flex-wrap -mx-4 items-center">
+      <div class="w-full xl:w-1/2 px-4 mb-14 xl:mb-0">
+        <div class="flex flex-wrap -mx-4 -mb-8">
+          <div class="w-full md:w-1/2 px-4 mb-8">
+            <div class="flex flex-col items-center justify-center p-6 bg-white border-3 border-indigo-900 rounded-2xl shadow-md text-center">
+              <div>
+                <h3 class="text-3xl md:text-4xl font-extrabold mb-3">235.000</h3>
+                <h4 class="text-xl font-extrabold mb-4">Projects completed</h4>
+                <p class="text-orange-400 font-extrabold">Stay connected with your team and make quick decisions wherever you are.</p>
+              </div>
+            </div>
+          </div>
+          <div class="w-full md:w-1/2 px-4 mb-8">
+            <div class="flex h-full items-center justify-center p-6 bg-white border-3 border-indigo-900 rounded-2xl shadow-md text-center">
+              <div class="flex flex-col h-full">
+                <h3 class="text-3xl md:text-4xl font-extrabold mb-3">$10M</h3>
+                <h4 class="text-xl font-extrabold mb-4">APR</h4>
+                <p class="text-orange-400 font-extrabold">Track how much money a company just in case</p>
+              </div>
+            </div>
+          </div>
+          <div class="w-full md:w-1/2 px-4 mb-8">
+            <div class="flex h-full items-center justify-center p-6 bg-white border-3 border-indigo-900 rounded-2xl shadow-md text-center">
+              <div class="flex flex-col h-full">
+                <h3 class="text-3xl md:text-4xl font-extrabold mb-3">+50.000</h3>
+                <h4 class="text-xl font-extrabold mb-4">Hours saved annually</h4>
+                <p class="text-orange-400 font-extrabold">Manage many companies, even with different languages.</p>
+              </div>
+            </div>
+          </div>
+          <div class="w-full md:w-1/2 px-4 mb-8">
+            <div class="flex h-full items-center justify-center p-6 bg-white border-3 border-indigo-900 rounded-2xl shadow-md text-center">
+              <div class="flex flex-col h-full">
+                <h3 class="text-3xl md:text-4xl font-extrabold mb-3">3.500</h3>
+                <h4 class="text-xl font-extrabold mb-4">Unique users</h4>
+                <p class="text-orange-400 font-extrabold">Everyone works the way they want to, on their own schedule.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-full xl:w-1/2 px-4">
+        <img class="block w-full h-128 object-cover border-3 border-indigo-900 rounded-2xl shadow-md" src="https://images.unsplash.com/photo-1522648485144-849409408aee?ixlib=rb-1.2.1&amp;ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=80" alt="">
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,21 @@
+<section class="py-24 bg-orange-500">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-wrap -mx-4">
+      <div class="w-full lg:w-1/3 p-4">
+        <div class="bg-orange-50 h-1 mb-10"></div>
+        <h2 class="text-white text-4xl font-bold font-heading mb-3">101K+</h2>
+        <p class="text-white">Users studying around the globe</p>
+      </div>
+      <div class="w-full lg:w-1/3 p-4">
+        <div class="bg-orange-50 h-1 mb-10"></div>
+        <h2 class="text-white text-4xl font-bold font-heading mb-3">352K</h2>
+        <p class="text-white">Registered Users</p>
+      </div>
+      <div class="w-full lg:w-1/3 p-4">
+        <div class="bg-orange-50 h-1 mb-10"></div>
+        <h2 class="text-white text-4xl font-bold font-heading mb-3">94K</h2>
+        <p class="text-white">Registered Users</p>
+      </div>
+    </div>
+  </div>
+</section>

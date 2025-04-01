@@ -1,0 +1,12 @@
+<section class="py-24 overflow-hidden">
+  <div class="container px-4 mx-auto">
+    <div class="py-14 bg-gradient-radial-dark rounded-6xl">
+      <div class="md:max-w-2xl mx-auto text-center px-4">
+        <span class="inline-block mb-4 text-sm text-green-400 font-medium tracking-tighter">Nightsable Card</span>
+        <h2 class="font-heading mb-6 text-5xl text-white tracking-5xl">Industry insights you wan`t delete. Delivered to your inbox weekly</h2>
+        <p class="mb-12 text-gray-300 max-w-lg mx-auto">Join 10,000 founders, get early access to Nightsable features, and learn how to squeeze every drop of revenue</p>
+        <a class="inline-block px-14 py-4 font-medium tracking-2xl border-2 border-green-400 bg-green-400 hover:bg-green-500 text-black focus:ring-4 focus:ring-green-500 focus:ring-opacity-40 rounded-full transition duration-300" href="#">Subscribe</a>
+      </div>
+    </div>
+  </div>
+</section>

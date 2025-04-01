@@ -1,0 +1,3 @@
+<section class="py-5 px-10">
+  <div class="flex items-center flex-wrap"><a class="inline-flex items-center tracking-tight bg-white px-5 py-3 rounded-5xl border border-neutral-100 text-sm font-medium hover:border-neutral-300 transition duration-200" href="#">Home</a><a class="inline-flex items-center tracking-tight bg-white px-5 py-3 rounded-5xl border border-neutral-100 text-sm font-medium hover:border-neutral-300 transition duration-200" href="#">Products</a><a class="inline-flex items-center tracking-tight bg-white px-5 py-3 rounded-5xl border border-neutral-100 text-sm font-medium hover:border-neutral-300 transition duration-200" href="#">Migra concept II with design app</a></div>
+</section>

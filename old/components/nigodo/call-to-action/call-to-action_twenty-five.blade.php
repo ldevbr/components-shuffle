@@ -1,0 +1,27 @@
+<section class="py-26 bg-white">
+  <div class="container px-4 mx-auto">
+    <div class="flex flex-wrap -mx-4 items-center">
+      <div class="w-full lg:w-1/2 px-4 mb-20 lg:mb-0">
+        <h1 class="max-w-lg xl:max-w-none text-3xl sm:text-4xl xl:text-5xl font-extrabold font-heading mb-6">Join 6,000+ startups growing with Flex</h1>
+        <div class="mb-8">
+          <div class="flex mb-4 items-center">
+            <img class="block w-6 h-6 mr-2 object-contain" src="nigodo-assets/circle-icon-green.svg" alt="">
+            <span class="text-lg font-extrabold">Mauris pellentesque congue libero nec</span>
+          </div>
+          <div class="flex mb-4 items-center">
+            <img class="block w-6 h-6 mr-2 object-contain" src="nigodo-assets/circle-icon-green.svg" alt="">
+            <span class="text-lg font-extrabold">Suspendisse mollis tincidunt</span>
+          </div>
+          <div class="flex items-center">
+            <img class="block w-6 h-6 mr-2 object-contain" src="nigodo-assets/circle-icon-green.svg" alt="">
+            <span class="text-lg font-extrabold">Praesent varius justo vel justo pulvinar</span>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center"><a class="inline-block w-full md:w-auto py-4 px-6 mb-4 md:mb-0 md:mr-4 text-center leading-6 text-lg text-white font-extrabold bg-indigo-800 hover:bg-indigo-900 border-3 border-indigo-900 shadow rounded transition duration-200" href="#">Request a demo</a><a class="inline-block w-full md:w-auto py-4 px-6 text-center leading-6 text-lg text-indigo-900 hover:text-white font-extrabold bg-white hover:bg-indigo-800 border-3 border-indigo-900 shadow rounded transition duration-200" href="#">Learn More</a></div>
+      </div>
+      <div class="w-full lg:w-1/2 px-4">
+        <img class="block mx-auto w-full h-156 object-cover border-3 border-indigo-900 rounded-2xl shadow-lg" src="nigodo-assets/img/photo-board.jpg" alt="">
+      </div>
+    </div>
+  </div>
+</section>

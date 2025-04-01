@@ -1,0 +1,132 @@
+<section x-data="{ slideWidth: 0, activeSlide: 0, slideCount: 3 }" class="py-20 lg:py-32 overflow-hidden bg-gray-900">
+  <div class="container px-4 mx-auto">
+    <div class="max-w-lg lg:max-w-7xl mx-auto">
+      <div class="flex flex-wrap -mx-4 mb-18 items-center">
+        <div class="w-full lg:w-1/2 px-4 mb-8 lg:mb-0">
+          <div class="max-w-md">
+            <h1 class="font-heading text-4xl xs:text-6xl font-bold text-gray-50">
+              <span>Customer is Our</span>
+              <span class="font-serif italic">Priority</span>
+            </h1>
+          </div>
+        </div>
+        <div class="w-full lg:w-1/2 px-4">
+          <div class="max-w-lg lg:ml-auto">
+            <p class="text-gray-300">Risus viverra justo sagittis vestibulum metus. Massa lacinia eros posuere cursus sed vestibulum massa gravida. Turpis volutpat faucibus hac sed suspendisse convallis vestibulum massa.</p>
+          </div>
+        </div>
+      </div>
+      <div class="overflow-hidden">
+          <div :style="'transform: translateX(-' + slideWidth + 'px)'" class="flex transition-transform duration-500 ease-in-out -m-5">
+                <div x-ref="slide1" class="flex-shrink-0 h-full w-full p-5">
+                    <div class="flex flex-wrap mb-16 lg:mb-12 items-center">
+                        <div class="relative w-full lg:w-1/2 pb-16 lg:pb-0 px-4 mb-12 lg:mb-0">
+                          <div class="hidden lg:block absolute top-1/2 right-0 transform -translate-y-1/2 w-px h-60 bg-gray-500"></div>
+                          <div class="lg:hidden absolute bottom-0 left-1/2 transform -translate-x-1/2 h-px w-52 bg-gray-500"></div>
+                          <div class="max-w-sm">
+                            <img class="block mb-6" src="saturn-assets/images/testimonials/quote-white.svg" alt="">
+                            <h5 class="text-xl font-semibold text-white mb-10">Really recommend for agency</h5>
+                            <p class="text-lg text-gray-300 mb-6">“They are able to help a startup like mine scale and are very responsive to all our unique needs”</p>
+                            <div class="flex items-center">
+                              <img class="block w-12 h-12 rounded-full" src="saturn-assets/images/testimonials/avatar-reviews2.png" alt="">
+                              <div class="ml-4">
+                                <span class="block font-semibold text-white leading-none mb-1">Jhonatan Albert</span>
+                                <span class="block text-sm text-gray-400">Founder of Saturn</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="w-full lg:w-1/2 px-4">
+                          <div class="max-w-sm lg:mx-auto">
+                            <img class="block mb-6" src="saturn-assets/images/testimonials/quote-white.svg" alt="">
+                            <h5 class="text-xl font-semibold text-white mb-10">Amazing Experience</h5>
+                            <p class="text-lg text-gray-300 mb-6">“They are able to help a startup like mine scale and are very responsive to all our unique needs”</p>
+                            <div class="flex items-center">
+                              <img class="block w-12 h-12 rounded-full" src="saturn-assets/images/testimonials/avatar-reviews1.png" alt="">
+                              <div class="ml-4">
+                                <span class="block font-semibold text-white leading-none mb-1">Jovanca Azalea</span>
+                                <span class="block text-sm text-gray-400">CTO of Coca Soft</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div x-ref="slide2" class="flex-shrink-0 h-full w-full p-5">
+                    <div class="flex flex-wrap mb-16 lg:mb-12 items-center">
+                        <div class="relative w-full lg:w-1/2 pb-16 lg:pb-0 px-4 mb-12 lg:mb-0">
+                          <div class="hidden lg:block absolute top-1/2 right-0 transform -translate-y-1/2 w-px h-60 bg-gray-500"></div>
+                          <div class="lg:hidden absolute bottom-0 left-1/2 transform -translate-x-1/2 h-px w-52 bg-gray-500"></div>
+                          <div class="max-w-sm">
+                            <img class="block mb-6" src="saturn-assets/images/testimonials/quote-white.svg" alt="">
+                            <h5 class="text-xl font-semibold text-white mb-10">Outstanding Support for Scaling</h5>
+                            <p class="text-lg text-gray-300 mb-6">“We highly recommend Saturn for their exceptional support in helping our startup scale.”</p>
+                            <div class="flex items-center">
+                              <img class="block w-12 h-12 rounded-full" src="saturn-assets/images/testimonials/avatar-group-1.png" alt="">
+                              <div class="ml-4">
+                                <span class="block font-semibold text-white leading-none mb-1">John Doe</span>
+                                <span class="block text-sm text-gray-400">Founder of Saturn</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="w-full lg:w-1/2 px-4">
+                          <div class="max-w-sm lg:mx-auto">
+                            <img class="block mb-6" src="saturn-assets/images/testimonials/quote-white.svg" alt="">
+                            <h5 class="text-xl font-semibold text-white mb-10">Impressive Partnership</h5>
+                            <p class="text-lg text-gray-300 mb-6">“Our experience with Saturn has been nothing short of impressive. They played a vital role in scaling our startup.”</p>
+                            <div class="flex items-center">
+                              <img class="block w-12 h-12 rounded-full" src="saturn-assets/images/testimonials/avatar-group-4.png" alt="">
+                              <div class="ml-4">
+                                <span class="block font-semibold text-white leading-none mb-1">Darren Dunlap</span>
+                                <span class="block text-sm text-gray-400">CTO of Coca Soft</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div x-ref="slide3" class="flex-shrink-0 h-full w-full p-5">
+                    <div class="flex flex-wrap mb-16 lg:mb-12 items-center">
+                        <div class="relative w-full lg:w-1/2 pb-16 lg:pb-0 px-4 mb-12 lg:mb-0">
+                          <div class="hidden lg:block absolute top-1/2 right-0 transform -translate-y-1/2 w-px h-60 bg-gray-500"></div>
+                          <div class="lg:hidden absolute bottom-0 left-1/2 transform -translate-x-1/2 h-px w-52 bg-gray-500"></div>
+                          <div class="max-w-sm">
+                            <img class="block mb-6" src="saturn-assets/images/testimonials/quote-white.svg" alt="">
+                            <h5 class="text-xl font-semibold text-white mb-10">Top-notch Assistance for Growth</h5>
+                            <p class="text-lg text-gray-300 mb-6">“Saturn's support in helping our agency grow has been outstanding. Their responsiveness to our distinct requirements sets them apart”</p>
+                            <div class="flex items-center">
+                              <img class="block w-12 h-12 rounded-full" src="saturn-assets/images/testimonials/avatar-group-7.png" alt="">
+                              <div class="ml-4">
+                                <span class="block font-semibold text-white leading-none mb-1">David P. Pry</span>
+                                <span class="block text-sm text-gray-400">Founder of Saturn</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="w-full lg:w-1/2 px-4">
+                          <div class="max-w-sm lg:mx-auto">
+                            <img class="block mb-6" src="saturn-assets/images/testimonials/quote-white.svg" alt="">
+                            <h5 class="text-xl font-semibold text-white mb-10">Invaluable Collaboration</h5>
+                            <p class="text-lg text-gray-300 mb-6">“We've had an incredible experience working with Saturn. Their support has been instrumental in the growth of our startup”</p>
+                            <div class="flex items-center">
+                              <img class="block w-12 h-12 rounded-full" src="saturn-assets/images/testimonials/avatar-group-3.png" alt="">
+                              <div class="ml-4">
+                                <span class="block font-semibold text-white leading-none mb-1">John Doe</span>
+                                <span class="block text-sm text-gray-400">CTO of Coca Soft</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+          </div>
+      </div>
+      <div class="flex items-center justify-center">
+        <div x-on:click="activeSlide = 0, slideWidth = $refs['slide1'].offsetWidth * 0" :class="{'bg-orange-900': activeSlide === 0, 'bg-gray-400 hover:bg-gray-200': activeSlide !== 0 }" class="bg-orange-900 inline-block mr-1 w-7 h-1 bg-gray-400 cursor-pointer"></div>
+        <div x-on:click="activeSlide = 1, slideWidth = $refs['slide2'].offsetWidth * 1" :class="{'bg-orange-900': activeSlide === 1, 'bg-gray-400 hover:bg-gray-200': activeSlide !== 1 }" class="bg-gray-400 hover:bg-gray-200 inline-block mr-1 w-7 h-1 cursor-pointer"></div>
+        <div x-on:click="activeSlide = 2, slideWidth = $refs['slide3'].offsetWidth * 2" :class="{'bg-orange-900': activeSlide === 2, 'bg-gray-400 hover:bg-gray-200': activeSlide !== 2 }" class="bg-gray-400 hover:bg-gray-200 inline-block mr-1 w-7 h-1 cursor-pointer"></div>
+      </div>
+    </div>
+  </div>
+</section>

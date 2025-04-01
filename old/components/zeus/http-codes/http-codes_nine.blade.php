@@ -1,0 +1,13 @@
+<section class="py-20">
+  <div class="container px-4 mx-auto">
+    <div class="mb-16 text-center">
+      <span class="text-xs font-semibold text-gray-500 uppercase">Error 404</span>
+      <h2 class="mt-8 mb-10 text-4xl font-semibold font-heading">Page not found</h2>
+      <p class="mb-12 text-xl text-gray-500">Sorry! We are unable to find the page you are looking for</p>
+      <div class="flex flex-wrap justify-center"><a class="w-full md:w-auto px-8 py-4 mb-4 md:mb-0 md:mr-4 bg-red-400 hover:bg-red-300 text-sm text-white font-medium leading-normal rounded" href="#">Go back to Homepage</a><a class="w-full md:w-auto px-12 py-4 border hover:border-gray-500 text-sm font-medium leading-normal rounded" href="#">Try Again</a></div>
+    </div>
+    <div class="max-w-4xl h-64 md:h-112 mx-auto">
+      <img class="h-full w-full rounded-xl object-cover object-top" src="https://images.unsplash.com/photo-1524673168553-75e292ad3312?ixlib=rb-1.2.1&amp;ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&amp;auto=format&amp;fit=crop&amp;w=1050&amp;q=80" alt="">
+    </div>
+  </div>
+</section>

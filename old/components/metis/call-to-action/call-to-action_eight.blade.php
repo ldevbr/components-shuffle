@@ -1,0 +1,7 @@
+<section class="pt-20 pb-24 bg-blue-600">
+  <div class="max-w-xl mx-auto text-center">
+    <span class="inline-block py-1 px-3 bg-blue-500 text-xs text-white font-semibold rounded-xl">Lorem ipsum</span>
+    <h2 class="mt-3 text-3xl md:text-4xl text-white font-bold font-heading">Lorem ipsum dolor sit amet consectetur</h2>
+    <div class="mt-6"><a class="inline-block text-xs py-4 px-8 bg-white hover:bg-blue-600 text-blue-600 hover:text-white font-semibold leading-none border hover:border-white rounded transition duration-300" href="#">Check Now</a></div>
+  </div>
+</section>

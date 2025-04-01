@@ -1,0 +1,83 @@
+<section class="relative py-20 md:pt-32 bg-blue-800 overflow-x-hidden" x-data="{ showContent: false, slideWidth: 0, activeSlide: 0, slideCount: 3 }">
+  <img class="absolute h-24 md:h-auto top-0 left-0 right-0" src="yofte-assets/elements/line-top.svg" alt="">
+  <div class="relative container px-4 mx-auto">
+    <h2 class="mb-10 xl:mb-20 text-5xl text-white font-bold font-heading">What Customers Say</h2>
+    <div class="flex xl:hidden items-center mb-20">
+      <button x-on:click.prevent="activeSlide > 0 ? (activeSlide -= 1, slideWidth -= $refs['slide' + (activeSlide + 1)].offsetWidth) : null" class="flex items-center justify-center w-12 h-12 mr-5 bg-orange-300 hover:bg-orange-400 rounded-md">
+        <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3.02344 5.99748L7.14844 10.1225L5.97043 11.3008L0.66742 5.99748L5.97043 0.694179L7.14844 1.87248L3.02344 5.99748Z" fill="white"></path>
+        </svg>
+      </button>
+      <button x-on:click.prevent="activeSlide < slideCount - 1 ? (activeSlide += 1, slideWidth += $refs['slide' + activeSlide].offsetWidth) : activeSlide = slideCount - 1" class="flex items-center justify-center w-12 h-12 bg-blue-300 hover:bg-blue-400 rounded-md">
+        <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4.97656 6.00252L0.851562 1.87752L2.02957 0.699219L7.33258 6.00252L2.02957 11.3058L0.851562 10.1275L4.97656 6.00252Z" fill="white"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="relative max-w-4xl mx-auto">
+      <button x-on:click.prevent="activeSlide > 0 ? (activeSlide -= 1, slideWidth -= $refs['slide' + (activeSlide + 1)].offsetWidth) : null" class="hidden xl:flex absolute z-50 top-1/2 left-0 -ml-32 -mt-12 transform translate-y-1/2 items-center justify-center w-12 h-12 bg-orange-300 hover:bg-orange-400 rounded-md">
+        <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3.02344 5.99748L7.14844 10.1225L5.97043 11.3008L0.66742 5.99748L5.97043 0.694179L7.14844 1.87248L3.02344 5.99748Z" fill="white"></path>
+        </svg>
+      </button>
+      <button x-on:click.prevent="activeSlide < slideCount - 1 ? (activeSlide += 1, slideWidth += $refs['slide' + activeSlide].offsetWidth) : activeSlide = slideCount - 1" class="hidden xl:flex absolute z-50 top-1/2 right-0 -mr-32 -mt-12 transform translate-y-1/2 items-center justify-center w-12 h-12 bg-blue-300 hover:bg-blue-400 rounded-md">
+        <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4.97656 6.00252L0.851562 1.87752L2.02957 0.699219L7.33258 6.00252L2.02957 11.3058L0.851562 10.1275L4.97656 6.00252Z" fill="white"></path>
+        </svg>
+      </button>
+      <div class="overflow-hidden">
+        <div :style="'transform: translateX(-' + slideWidth + 'px)'" class="flex transition-transform duration-500 ease-in-out">
+          <div x-ref="slide1" class="flex-shrink-0 w-full px-5">
+            <div class="relative">
+              <div class="absolute inset-0 bg-blue-200 my-8 -ml-6 -mr-6"></div>
+              <div class="relative mx-auto mb-20 py-12 md:py-28 bg-blue-300">
+                <img class="w-32 h-32 mb-10 mx-auto rounded-full" src="yofte-assets/images/placeholder-portrait.png" alt="">
+                <div class="relative max-w-2xl px-4 mx-auto">
+                  <img class="hidden md:block absolute top-0 left-0" src="yofte-assets/elements/quote.svg" alt="">
+                  <img class="hidden md:block absolute top-0 right-0" src="yofte-assets/elements/quote.svg" alt="">
+                  <div class="max-w-md mx-auto px-4">
+                    <h3 class="mb-16 text-2xl font-bold font-heading text-white">Tonight I had interdum at ante porta, eleifend feugiat nunc. In semper euismod mi a accumsan. Thaaank you! 👏💥</h3>
+                    <p class="text-gray-50">Alice Kenowski, NYC</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div x-ref="slide2" class="flex-shrink-0 w-full px-5">
+            <div class="relative">
+              <div class="absolute inset-0 bg-blue-200 my-8 -ml-6 -mr-6"></div>
+              <div class="relative mx-auto mb-20 py-12 md:py-28 bg-blue-300">
+                <img class="w-32 h-32 mb-10 mx-auto rounded-full" src="yofte-assets/images/placeholder-portrait.png" alt="">
+                <div class="relative max-w-2xl px-4 mx-auto">
+                  <img class="hidden md:block absolute top-0 left-0" src="yofte-assets/elements/quote.svg" alt="">
+                  <img class="hidden md:block absolute top-0 right-0" src="yofte-assets/elements/quote.svg" alt="">
+                  <div class="max-w-md mx-auto px-4">
+                    <h3 class="mb-16 text-2xl font-bold font-heading text-white">Earlier today I enjoyed sodales at lacus malesuada, consequat pharetra velit. Aenean gravida turpis ut luctus. Pellentesque vestibulum dictum nunc id ultrices. 👏💥</h3>
+                    <p class="text-gray-50">Mike Lens, NYC</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div x-ref="slide3" class="flex-shrink-0 w-full px-5">
+            <div class="relative">
+              <div class="absolute inset-0 bg-blue-200 my-8 -ml-6 -mr-6"></div>
+              <div class="relative mx-auto mb-20 py-12 md:py-28 bg-blue-300">
+                <img class="w-32 h-32 mb-10 mx-auto rounded-full" src="yofte-assets/images/placeholder-portrait.png" alt="">
+                <div class="relative max-w-2xl px-4 mx-auto">
+                  <img class="hidden md:block absolute top-0 left-0" src="yofte-assets/elements/quote.svg" alt="">
+                  <img class="hidden md:block absolute top-0 right-0" src="yofte-assets/elements/quote.svg" alt="">
+                  <div class="max-w-md mx-auto px-4">
+                    <h3 class="mb-16 text-2xl font-bold font-heading text-white">This afternoon I savored fusce at justo tempus, bibendum fermentum mauris. Proin aliquet elit et orci. Curabitur vehicula libero at risus ultricies. 👏💥</h3>
+                    <p class="text-gray-50">Lily Fonteno, NYC</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div :class="{'hidden': showContent}" class="text-center"><a x-on:click.prevent="showContent = true" class="inline-block bg-orange-300 hover:bg-orange-400 text-white font-bold font-heading py-5 px-8 rounded-md uppercase" href="#">Show More</a></div>
+  </div>
+</section>

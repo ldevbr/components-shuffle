@@ -1,0 +1,83 @@
+<section class="py-24 bg-orange-50">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-wrap -mx-4">
+      <div class="w-full lg:w-1/3 p-4">
+        <h1 class="text-4xl lg:text-5xl font-bold font-heading mb-6">FAQ</h1>
+        <p class="text-xl font-bold font-heading max-w-xs">
+          <span>Still have more questions? Visit our</span>
+          <span></span>
+          <a class="text-orange-500 hover:underline" href="#">help center</a>
+          <span></span>
+          <span>to get in touch.</span>
+        </p>
+      </div>
+      <div class="w-full lg:w-2/3 p-4">
+        <div x-data="{ accordion: false }" x-on:click="accordion = !accordion" class="bg-white rounded-3xl mb-3 p-6 cursor-pointer">
+          <div class="flex items-center justify-between gap-6">
+            <h2 class="text-lg font-bold font-heading">What is Solstice? What is it for?</h2>
+            <a :class="{ 'rotate-180': accordion, 'rotate-0': !accordion }" class="transform hover:text-opacity-70 transition duration-200 w-6 h-6" href="#">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M19.5 8.25L12 15.75L4.5 8.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </div>
+          <div x-ref="container" :style="accordion ? 'height: ' + $refs.container.scrollHeight + 'px' : ''" class="overflow-hidden h-0 duration-500">
+            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam et tincidunt est. Duis odio eros, mattis id elit vitae, molestie tempus massa. Vestibulum varius risus quis erat egestas, et tincidunt metus vestibulum.</p>
+          </div>
+        </div>
+        <div x-data="{ accordion: false }" x-on:click="accordion = !accordion" class="bg-white rounded-3xl mb-3 p-6 cursor-pointer">
+          <div class="flex items-center justify-between gap-6">
+            <h2 class="text-lg font-bold font-heading">What steps do I need to take to join?</h2>
+            <a :class="{ 'rotate-180': accordion, 'rotate-0': !accordion }" class="transform hover:text-opacity-70 transition duration-200 w-6 h-6" href="#">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M19.5 8.25L12 15.75L4.5 8.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </div>
+          <div x-ref="container" :style="accordion ? 'height: ' + $refs.container.scrollHeight + 'px' : ''" class="overflow-hidden h-0 duration-500">
+            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam et tincidunt est. Duis odio eros, mattis id elit vitae, molestie tempus massa. Vestibulum varius risus quis erat egestas, et tincidunt metus vestibulum.</p>
+          </div>
+        </div>
+        <div x-data="{ accordion: false }" x-on:click="accordion = !accordion" class="bg-white rounded-3xl mb-3 p-6 cursor-pointer">
+          <div class="flex items-center justify-between gap-6">
+            <h2 class="text-lg font-bold font-heading">Do you facilitate any regular events or offer rooms for group discussions?</h2>
+            <a :class="{ 'rotate-180': accordion, 'rotate-0': !accordion }" class="transform hover:text-opacity-70 transition duration-200 w-6 h-6" href="#">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M19.5 8.25L12 15.75L4.5 8.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </div>
+          <div x-ref="container" :style="accordion ? 'height: ' + $refs.container.scrollHeight + 'px' : ''" class="overflow-hidden h-0 duration-500">
+            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam et tincidunt est. Duis odio eros, mattis id elit vitae, molestie tempus massa. Vestibulum varius risus quis erat egestas, et tincidunt metus vestibulum.</p>
+          </div>
+        </div>
+        <div x-data="{ accordion: false }" x-on:click="accordion = !accordion" class="bg-white rounded-3xl mb-3 p-6 cursor-pointer">
+          <div class="flex items-center justify-between gap-6">
+            <h2 class="text-lg font-bold font-heading">Is there a particular subject I should focus on learning?</h2>
+            <a :class="{ 'rotate-180': accordion, 'rotate-0': !accordion }" class="transform hover:text-opacity-70 transition duration-200 w-6 h-6" href="#">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M19.5 8.25L12 15.75L4.5 8.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </div>
+          <div x-ref="container" :style="accordion ? 'height: ' + $refs.container.scrollHeight + 'px' : ''" class="overflow-hidden h-0 duration-500">
+            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam et tincidunt est. Duis odio eros, mattis id elit vitae, molestie tempus massa. Vestibulum varius risus quis erat egestas, et tincidunt metus vestibulum.</p>
+          </div>
+        </div>
+        <div x-data="{ accordion: false }" x-on:click="accordion = !accordion" class="bg-white rounded-3xl mb-3 p-6 cursor-pointer">
+          <div class="flex items-center justify-between gap-6">
+            <h2 class="text-lg font-bold font-heading">Can I make it a fun group study session by inviting my buddies?</h2>
+            <a :class="{ 'rotate-180': accordion, 'rotate-0': !accordion }" class="transform hover:text-opacity-70 transition duration-200 w-6 h-6" href="#">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M19.5 8.25L12 15.75L4.5 8.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </div>
+          <div x-ref="container" :style="accordion ? 'height: ' + $refs.container.scrollHeight + 'px' : ''" class="overflow-hidden h-0 duration-500">
+            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam et tincidunt est. Duis odio eros, mattis id elit vitae, molestie tempus massa. Vestibulum varius risus quis erat egestas, et tincidunt metus vestibulum.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

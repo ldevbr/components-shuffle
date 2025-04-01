@@ -1,0 +1,38 @@
+<section class="py-8 px-4 lg:px-10 bg-blue-800" x-data="{ mobileNavOpen: false }">
+  <div class="container px-4 mx-auto">
+    <nav class="relative">
+      <div class="flex justify-between items-center">
+        <a class="text-lg font-semibold" href="#">
+          <img class="h-7" src="bendis-assets/logos/bendis-light.svg" alt="" width="auto">
+        </a>
+        <button x-on:click="mobileNavOpen = !mobileNavOpen">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="6" width="20" height="2" fill="white"></rect><rect x="2" y="11" width="20" height="2" fill="white"></rect><rect x="2" y="16" width="20" height="2" fill="white"></rect></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div :class="{'block': mobileNavOpen, 'hidden': !mobileNavOpen}" class="hidden fixed top-0 left-0 bottom-0 w-5/6 max-w-sm z-50">
+    <div x-on:click="mobileNavOpen = !mobileNavOpen" class="fixed inset-0 bg-blue-800 opacity-90"></div>
+    <nav class="relative flex flex-col py-8 w-full h-full bg-white border-r overflow-y-auto">
+      <div class="flex items-center mb-16 pr-6">
+        <a class="ml-16 mr-auto text-xl text-blue-800 font-semibold leading-none" href="#">
+          <img class="h-7" src="bendis-assets/logos/bendis-blue.svg" alt="" width="auto">
+        </a>
+      </div>
+      <div>
+        <ul>
+          <li class="mb-1"><a class="block pl-16 py-5 font-semibold text-blue-800 hover:bg-blue-50 rounded" href="#">About</a></li>
+          <li class="mb-1"><a class="block pl-16 py-5 font-semibold text-blue-800 hover:bg-blue-50 rounded" href="#">Company</a></li>
+          <li class="mb-1"><a class="block pl-16 py-5 font-semibold text-blue-800 hover:bg-blue-50 rounded" href="#">Services</a></li>
+          <li class="mb-1"><a class="block pl-16 py-5 font-semibold text-blue-800 hover:bg-blue-50 rounded" href="#">Testimonials</a></li>
+        </ul>
+      </div>
+      <div class="mt-auto px-10">
+        <div class="pt-6"><a class="block mb-2 py-4 text-center text-blue-800 font-semibold" href="#">Sign in</a><a class="block py-4 text-center text-blue-800 leading-normal uppercase border-2 border-blue-800 hover:bg-blue-50 font-semibold" href="#">Sign Up</a></div>
+        <p class="mt-6 mb-4 text-sm text-center text-blue-400">
+          <span>© 2021 All rights reserved © Wireframes Corporation 2021</span>
+        </p>
+      </div>
+    </nav>
+  </div>
+</section>

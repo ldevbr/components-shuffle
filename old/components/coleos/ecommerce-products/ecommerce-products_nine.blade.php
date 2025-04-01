@@ -1,0 +1,101 @@
+<section class="py-12 md:py-24 lg:py-32" x-data="{ showContent: false }">
+  <div class="container px-4 mx-auto">
+    <h2 class="text-4xl text-center font-heading font-semibold text-rhino-600 tracking-xs mb-14">Our products</h2>
+    <div class="flex flex-wrap -mx-4 -mb-8">
+      <div class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <div>
+            <span class="inline-block py-1 px-3 mr-2 text-2xs text-white font-bold bg-orange-500 uppercase rounded-full">New</span>
+            <span class="inline-block py-1 px-3 text-2xs text-rhino-700 font-bold bg-white uppercase rounded-full">Sale</span>
+          </div>
+          <img class="absolute top-0 left-1/2 mt-5 transform -translate-x-1/2" src="coleos-assets/product-blocks/medium-product-no-bg-1.png" alt="">
+          <div class="relative z-10 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">Nike Dark SuperSpeed™ sneakers</span>
+            <span class="block text-base text-rhino-300">$ 199.00</span>
+          </div>
+        </a>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <span class="relative z-10 inline-block py-1 px-3 text-2xs text-rhino-700 font-bold bg-white uppercase rounded-full">Sale</span>
+          <img class="absolute top-0 left-1/2 mt-16 transform -translate-x-1/2" src="coleos-assets/product-blocks/medium-product-no-bg-2.png" alt="">
+          <div class="relative z-1 0 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">Summer Slim Shorts</span>
+            <span class="block text-base text-rhino-300">$ 79.00</span>
+          </div>
+        </a>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <img class="absolute top-0 left-1/2 mt-16 transform -translate-x-1/2" src="coleos-assets/product-blocks/medium-product-no-bg-3.png" alt="">
+          <div class="relative z-1 0 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">White Label Cap</span>
+            <span class="block text-base text-rhino-300">$ 199.00</span>
+          </div>
+        </a>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <img class="absolute top-0 left-1/2 transform -translate-x-1/2 md:w-full h-auto" src="coleos-assets/product-blocks/medium-product-no-bg-4.png" alt="">
+          <div class="relative z-1 0 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">Brown Original Jacket</span>
+            <span class="block text-base text-rhino-300">$ 249.00</span>
+          </div>
+        </a>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <span class="relative z-10 inline-block py-1 px-3 text-2xs text-white font-bold bg-rhino-600 uppercase rounded-full">Limited</span>
+          <img class="absolute top-0 left-1/2 mt-20 transform -translate-x-1/2" src="coleos-assets/product-blocks/medium-product-no-bg-5.png" alt="">
+          <div class="relative z-1 0 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">White Label Cap</span>
+            <span class="block text-base text-rhino-300">$ 199.00</span>
+          </div>
+        </a>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <span class="relative z-10 inline-block py-1 px-3 text-2xs text-rhino-700 font-bold bg-white uppercase rounded-full">Sale</span>
+          <img class="absolute top-0 left-1/2 mt-20 transform -translate-x-1/2" src="coleos-assets/product-blocks/medium-product-no-bg-6.png" alt="">
+          <div class="relative z-1 0 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">Summer Slim Shorts</span>
+            <span class="block text-base text-rhino-300">$ 79.00</span>
+          </div>
+        </a>
+      </div>
+      <div :class="{'hidden': !showContent}" class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8 hidden">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <div>
+            <span class="inline-block py-1 px-3 mr-2 text-2xs text-white font-bold bg-orange-500 uppercase rounded-full">New</span>
+            <span class="inline-block py-1 px-3 text-2xs text-rhino-700 font-bold bg-white uppercase rounded-full">Sale</span>
+          </div>
+          <img class="absolute top-0 left-1/2 mt-5 transform -translate-x-1/2" src="coleos-assets/product-blocks/medium-product-no-bg-1.png" alt="">
+          <div class="relative z-10 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">Nike Dark SuperSpeed™ sneakers</span>
+            <span class="block text-base text-rhino-300">$ 199.00</span>
+          </div>
+        </a>
+      </div>
+      <div :class="{'hidden': !showContent}" class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8 hidden">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <span class="relative z-10 inline-block py-1 px-3 text-2xs text-rhino-700 font-bold bg-white uppercase rounded-full">Sale</span>
+          <img class="absolute top-0 left-1/2 mt-16 transform -translate-x-1/2" src="coleos-assets/product-blocks/medium-product-no-bg-2.png" alt="">
+          <div class="relative z-1 0 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">Summer Slim Shorts</span>
+            <span class="block text-base text-rhino-300">$ 79.00</span>
+          </div>
+        </a>
+      </div>
+      <div :class="{'hidden': !showContent}" class="w-full md:w-1/2 lg:w-1/3 px-4 pb-8 hidden">
+        <a class="relative flex flex-col items-start h-112 max-w-sm md:max-w-none mx-auto py-6 px-6 bg-coolGray-100 rounded-xl border-2 border-transparent hover:border-purple-500 transition duration-150 overflow-hidden" href="#">
+          <img class="absolute top-0 left-1/2 mt-16 transform -translate-x-1/2" src="coleos-assets/product-blocks/medium-product-no-bg-3.png" alt="">
+          <div class="relative z-1 0 w-full mt-auto">
+            <span class="block text-base text-rhino-500 mb-1">White Label Cap</span>
+            <span class="block text-base text-rhino-300">$ 199.00</span>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="mt-12 text-center"><a x-on:click.prevent="showContent = true" :class="{ 'hidden': showContent }" class="inline-flex h-12 py-2 px-4 items-center justify-center text-sm font-medium text-purple-500 hover:text-white bg-white border border-purple-500 rounded-sm hover:bg-purple-500 transition duration-200" href="#">Show more</a></div>
+  </div>
+</section>

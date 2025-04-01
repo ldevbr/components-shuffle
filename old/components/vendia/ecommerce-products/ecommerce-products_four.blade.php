@@ -1,0 +1,30 @@
+<section class="py-12 md:py-24 lg:py-32 bg-black">
+  <div class="container mx-auto px-4">
+    <div class="max-w-2xl mx-auto px-4 lg:max-w-none">
+      <div class="flex flex-wrap">
+        <div class="w-full lg:w-1/2 relative">
+          <img class="absolute top-0 left-0 w-full h-full img-fluid" src="vendia-assets/images/category/double-product1.png" alt="" style="object-fit: cover;">
+          <div class="max-w-lg pt-10 px-5 lg:px-10 pb-72 relative">
+            <span class="font-medium">Save 20% on every purchase</span>
+            <h4 class="font-bold text-4xl sm:text-5xl mt-3 mb-6">Stay hidrated every hour, every minute</h4>
+            <a class="relative group inline-flex items-center h-13 px-6 py-3 text-center font-bold text-black transition duration-200 overflow-hidden" href="#">
+              <div class="absolute top-0 left-0 w-full h-24 transform -translate-y-8 group-hover:-translate-y-1 transition duration-500 bg-gradient-to-br from-yellow-500 via-green-300 to-blue-500"></div>
+              <span class="relative">Shop Now</span>
+            </a>
+          </div>
+        </div>
+        <div class="w-full lg:w-1/2 relative">
+          <img class="absolute top-0 left-0 w-full h-full img-fluid" src="vendia-assets/images/category/double-product2.png" alt="" style="object-fit: cover;">
+          <div class="max-w-xl mx-auto text-center pt-10 px-5 lg:px-10 pb-72 relative">
+            <span class="font-medium">Fintess &amp; Wellness</span>
+            <h4 class="font-bold text-4xl sm:text-5xl mt-3 mb-6">Stay fit with comfort</h4>
+            <a class="relative group inline-flex items-center h-13 px-6 py-3 text-center font-bold text-black transition duration-200 overflow-hidden" href="#">
+              <div class="absolute top-0 left-0 w-full h-24 transform -translate-y-8 group-hover:-translate-y-1 transition duration-500 bg-gradient-to-br from-yellow-500 via-green-300 to-blue-500"></div>
+              <span class="relative">Shop Now</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

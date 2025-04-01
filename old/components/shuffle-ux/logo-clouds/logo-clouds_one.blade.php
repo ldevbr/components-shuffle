@@ -1,0 +1,26 @@
+<section class="py-20">
+  <div class="container px-4 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="w-full md:w-1/2 lg:w-1/4 p-4">
+        <div class="bg-gray-50 rounded-lg py-12">
+          <img class="h-8 mx-auto" src="mockup-assets/logos/slack.svg" alt="">
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/4 p-4">
+        <div class="bg-gray-50 rounded-lg py-12">
+          <img class="h-8 mx-auto" src="mockup-assets/logos/dropbox.svg" alt="">
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/4 p-4">
+        <div class="bg-gray-50 rounded-lg py-12">
+          <img class="h-8 px-3 mx-auto" src="mockup-assets/logos/spotify.svg" alt="">
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 lg:w-1/4 p-4">
+        <div class="bg-gray-50 rounded-lg py-12">
+          <img class="h-8 mx-auto" src="mockup-assets/logos/stripe.svg" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

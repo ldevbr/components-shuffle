@@ -1,0 +1,34 @@
+<section class="py-26 bg-white">
+  <div class="container px-4 mx-auto">
+    <div class="flex flex-wrap -mx-4 items-center">
+      <div class="w-full lg:w-1/2 px-4 mb-20 lg:mb-0">
+        <div class="max-w-lg mb-12">
+          <span class="text-lg font-extrabold text-indigo-500">Section label</span>
+          <h1 class="text-3xl md:text-4xl font-extrabold font-heading mt-4 mb-6">We believe in the power of data</h1>
+          <p class="text-xl font-extrabold leading-8">Nigodo is the only business platform that lets you run your business on one platform, seamlessly across all digital channels.</p>
+        </div>
+        <div class="flex flex-wrap -mx-4">
+          <div class="w-full md:w-1/2 px-4 mb-20 text-center">
+            <h3 class="text-4xl xl:text-5xl font-extrabold mb-3">235.000</h3>
+            <h4 class="text-xl md:text-2xl font-extrabold">Projects completed</h4>
+          </div>
+          <div class="w-full md:w-1/2 px-4 mb-20 text-center">
+            <h3 class="text-4xl xl:text-5xl font-extrabold mb-3">$10M</h3>
+            <h4 class="text-xl md:text-2xl font-extrabold">APR</h4>
+          </div>
+          <div class="w-full md:w-1/2 px-4 mb-20 md:mb-0 text-center">
+            <h3 class="text-4xl xl:text-5xl font-extrabold mb-3">+50.000</h3>
+            <h4 class="text-xl md:text-2xl font-extrabold">Hours saved annually</h4>
+          </div>
+          <div class="w-full md:w-1/2 px-4 text-center">
+            <h3 class="text-4xl xl:text-5xl font-extrabold mb-3">3.500</h3>
+            <h4 class="text-xl md:text-2xl font-extrabold">Unique Users</h4>
+          </div>
+        </div>
+      </div>
+      <div class="w-full lg:w-1/2 px-4">
+        <img class="block w-full h-full object-cover border-3 border-indigo-900 rounded-2xl shadow-md" src="https://images.unsplash.com/photo-1522648485144-849409408aee?ixlib=rb-1.2.1&amp;ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=80" alt="">
+      </div>
+    </div>
+  </div>
+</section>

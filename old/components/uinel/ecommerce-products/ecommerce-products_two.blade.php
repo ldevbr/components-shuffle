@@ -1,0 +1,397 @@
+<section x-data="{ showContent: false }">
+  <div class="pt-12 pb-24 2xl:pb-44 bg-blueGray-100">
+    <div class="container px-4 mx-auto">
+      <ul class="flex flex-wrap items-center mb-10 xl:mb-0">
+        <li class="mr-6">
+          <a class="flex items-center text-sm font-medium text-gray-400 hover:text-gray-500" href="#">
+            <span>Home</span>
+            <svg class="ml-6" width="4" height="7" viewBox="0 0 4 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0.150291 0.898704C-0.0500975 0.692525 -0.0500975 0.359292 0.150291 0.154634C0.35068 -0.0507836 0.674443 -0.0523053 0.874831 0.154634L3.7386 3.12787C3.93899 3.33329 3.93899 3.66576 3.7386 3.8727L0.874832 6.84594C0.675191 7.05135 0.35068 7.05135 0.150292 6.84594C-0.0500972 6.63976 -0.0500972 6.30652 0.150292 6.10187L2.49888 3.49914L0.150291 0.898704Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </li>
+        <li class="mr-6">
+          <a class="flex items-center text-sm font-medium text-gray-400 hover:text-gray-500" href="#">
+            <span>Store</span>
+            <svg class="ml-6" width="4" height="7" viewBox="0 0 4 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0.150291 0.898704C-0.0500975 0.692525 -0.0500975 0.359292 0.150291 0.154634C0.35068 -0.0507836 0.674443 -0.0523053 0.874831 0.154634L3.7386 3.12787C3.93899 3.33329 3.93899 3.66576 3.7386 3.8727L0.874832 6.84594C0.675191 7.05135 0.35068 7.05135 0.150292 6.84594C-0.0500972 6.63976 -0.0500972 6.30652 0.150292 6.10187L2.49888 3.49914L0.150291 0.898704Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </li>
+        <li><a class="text-sm font-medium text-indigo-500 hover:text-indigo-600" href="#">New in</a></li>
+      </ul>
+      <div class="pb-9 text-center border-b border-black border-opacity-5">
+        <div class="relative">
+          <h2 class="mb-5 md:mb-0 text-9xl xl:text-10xl leading-normal font-heading font-medium text-center">New in</h2>
+          <span class="md:absolute md:right-0 md:bottom-3 text-sm text-gray-400 font-medium">449 products found</span>
+        </div>
+      </div>
+      <div class="flex flex-wrap py-5 mb-14 xl:mb-16 border-b border-black border-opacity-10">
+        <div class="w-full sm:w-1/3 lg:w-1/5 py-2 sm:px-3">
+          <a class="flex items-center py-5 px-8 xl:px-12 font-heading font-medium border border-gray-200 hover:border-gray-300 rounded-4xl" href="#">
+            <span>Category</span>
+            <svg class="relative top-px ml-6" width="8" height="5" viewBox="0 0 8 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.97291 0.193232C7.20854 -0.0644107 7.58938 -0.0644107 7.82328 0.193232C8.05804 0.450875 8.05978 0.867141 7.82328 1.12478L4.42529 4.80677C4.19053 5.06441 3.81056 5.06441 3.57406 4.80677L0.176073 1.12478C-0.0586909 0.868102 -0.0586909 0.450875 0.176073 0.193232C0.411706 -0.0644107 0.792544 -0.0644107 1.02644 0.193232L4.00098 3.21284L6.97291 0.193232Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="w-full sm:w-1/3 lg:w-1/5 py-2 sm:px-3">
+          <a class="flex items-center py-5 px-8 xl:px-12 font-heading font-medium border border-gray-200 hover:border-gray-300 rounded-4xl" href="#">
+            <span>Size</span>
+            <svg class="relative top-px ml-6" width="8" height="5" viewBox="0 0 8 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.97291 0.193232C7.20854 -0.0644107 7.58938 -0.0644107 7.82328 0.193232C8.05804 0.450875 8.05978 0.867141 7.82328 1.12478L4.42529 4.80677C4.19053 5.06441 3.81056 5.06441 3.57406 4.80677L0.176073 1.12478C-0.0586909 0.868102 -0.0586909 0.450875 0.176073 0.193232C0.411706 -0.0644107 0.792544 -0.0644107 1.02644 0.193232L4.00098 3.21284L6.97291 0.193232Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="w-full sm:w-1/3 lg:w-1/5 py-2 sm:px-3">
+          <a class="flex items-center py-5 px-8 xl:px-12 font-heading font-medium border border-gray-200 hover:border-gray-300 rounded-4xl" href="#">
+            <span>Colors</span>
+            <svg class="relative top-px ml-6" width="8" height="5" viewBox="0 0 8 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.97291 0.193232C7.20854 -0.0644107 7.58938 -0.0644107 7.82328 0.193232C8.05804 0.450875 8.05978 0.867141 7.82328 1.12478L4.42529 4.80677C4.19053 5.06441 3.81056 5.06441 3.57406 4.80677L0.176073 1.12478C-0.0586909 0.868102 -0.0586909 0.450875 0.176073 0.193232C0.411706 -0.0644107 0.792544 -0.0644107 1.02644 0.193232L4.00098 3.21284L6.97291 0.193232Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="w-full sm:w-1/3 lg:w-1/5 py-2 sm:px-3">
+          <a class="flex items-center py-5 px-8 xl:px-12 font-heading font-medium border border-gray-200 hover:border-gray-300 rounded-4xl" href="#">
+            <span>Price</span>
+            <svg class="relative top-px ml-6" width="8" height="5" viewBox="0 0 8 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.97291 0.193232C7.20854 -0.0644107 7.58938 -0.0644107 7.82328 0.193232C8.05804 0.450875 8.05978 0.867141 7.82328 1.12478L4.42529 4.80677C4.19053 5.06441 3.81056 5.06441 3.57406 4.80677L0.176073 1.12478C-0.0586909 0.868102 -0.0586909 0.450875 0.176073 0.193232C0.411706 -0.0644107 0.792544 -0.0644107 1.02644 0.193232L4.00098 3.21284L6.97291 0.193232Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="w-full sm:w-1/3 lg:w-1/5 py-2 sm:px-3">
+          <a class="flex items-center py-5 px-8 xl:px-12 font-heading font-medium border border-gray-200 hover:border-gray-300 rounded-4xl" href="#">
+            <span>Brand</span>
+            <svg class="relative top-px ml-6" width="8" height="5" viewBox="0 0 8 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.97291 0.193232C7.20854 -0.0644107 7.58938 -0.0644107 7.82328 0.193232C8.05804 0.450875 8.05978 0.867141 7.82328 1.12478L4.42529 4.80677C4.19053 5.06441 3.81056 5.06441 3.57406 4.80677L0.176073 1.12478C-0.0586909 0.868102 -0.0586909 0.450875 0.176073 0.193232C0.411706 -0.0644107 0.792544 -0.0644107 1.02644 0.193232L4.00098 3.21284L6.97291 0.193232Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="mx-auto max-w-3xl xl:max-w-5xl mb-10 xl:mb-24">
+        <div class="w-full mb-4">
+            <div class="xl:flex xl:items-center p-10 xl:pb-12 xl:px-14 xl:pt-16 bg-white rounded-3xl">
+              <div class="mb-8 xl:mb-0 xl:w-4/12 xl:pr-6">
+                <a href="#">
+                  <img class="mx-auto object-cover" src="uinel-assets/images/ecommerce-product-list/headphones-sony.png" alt="">
+                </a>
+              </div>
+              <div class="xl:w-8/12">
+                <div class="xl:flex xl:justify-between xl:items-start mb-4 xl:mb-20">
+                  <div class="xl:pr-3 mb-6 xl:mb-0 xl:w-8/12">
+                    <a href="#">
+                      <p class="mb-4 text-xl leading-8 font-heading font-medium hover:underline">Headphones SONY 1l X-O</p>
+                      <p class="text-darkBlueGray-400">The nulla commodo, commodo eros a lor, tristique lectus lorem sad 128 GB silver.</p>
+                    </a>
+                  </div>
+                  <p class="flex items-center xl:justify-end xl:pl-3 xl:w-4/12 text-xl text-blue-500 font-heading font-medium tracking-tighter">
+                    <span class="mr-2 text-xs">$</span>
+                    <span>44.90</span>
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center">
+                  <div class="w-1/2 xl:w-6/12">
+                    <div class="flex items-center" x-data="{ color: 1 }">
+                      <h3 class="mr-4 font-heading font-medium tracking-tighter">Color:</h3>
+                      <div class="mr-2 max-w-max border border-gray-300 p-1 rounded-full" :class="color == 1 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 1" class="block w-4 h-4 bg-white border rounded-full" href="#"></a></div>
+                      <div class="p-1 max-w-max border border-transparent rounded-full" :class="color == 2 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 2" class="block w-4 h-4 bg-gray-400 rounded-full" href="#"></a></div>
+                    </div>
+                  </div>
+                  <div class="w-1/2 xl:w-2/12">
+                    <svg class="xl:mx-auto 2xl:mr-0 ml-auto text-gray-400 hover:text-gray-500 cursor-pointer" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_476_640)">
+                        <path d="M13.5003 26.2061L4.70164 16.9253C3.92908 16.1443 3.41913 15.1374 3.24404 14.0471C3.06896 12.9568 3.23761 11.8385 3.72612 10.8505V10.8505C4.09513 10.1046 4.63415 9.45803 5.29877 8.96406C5.96338 8.47008 6.73457 8.14284 7.54879 8.00931C8.36301 7.87578 9.19696 7.93978 9.98192 8.19603C10.7669 8.45228 11.4804 8.89345 12.0637 9.48319L13.5003 10.9358L14.9369 9.48319C15.5202 8.89345 16.2337 8.45228 17.0186 8.19603C17.8036 7.93978 18.6376 7.87578 19.4518 8.00931C20.266 8.14284 21.0372 8.47008 21.7018 8.96406C22.3664 9.45803 22.9054 10.1046 23.2745 10.8505V10.8505C23.763 11.8385 23.9316 12.9568 23.7565 14.0471C23.5814 15.1374 23.0715 16.1443 22.2989 16.9253L13.5003 26.2061Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </g>
+                      <defs><clipPath id="clip0_476_640"><rect width="27" height="27" fill="white"></rect></clipPath></defs>
+                    </svg>
+                  </div>
+                  <div class="mt-6 xl:mt-0 w-full xl:w-4/12">
+                    <div class="lg:mx-auto xl:mr-0 lg:max-w-max"><a class="block py-4 px-10 w-full text-lg leading-5 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Add to bag</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full mb-4">
+            <div class="xl:flex xl:items-center p-10 xl:pb-12 xl:px-14 xl:pt-16 bg-white rounded-3xl">
+              <div class="mb-8 xl:mb-0 xl:w-4/12 xl:pr-6">
+                <a href="#">
+                  <img class="mx-auto object-cover" src="uinel-assets/images/ecommerce-product-list/iphone-12-pro.png" alt="">
+                </a>
+              </div>
+              <div class="xl:w-8/12">
+                <div class="xl:flex sm:justify-between xl:items-start mb-4 xl:mb-20">
+                  <div class="xl:pr-3 mb-6 xl:mb-0 xl:w-8/12">
+                    <a href="#">
+                      <p class="mb-4 text-xl leading-8 font-heading font-medium hover:underline">Apple iPhone 12 Pro (128GB) Silver</p>
+                      <p class="text-darkBlueGray-400">The nulla commodo, commodo eros a lor, tristique lectus lorem sad 128 GB silver.</p>
+                    </a>
+                  </div>
+                  <div class="xl:pl-3 xl:w-4/12">
+                    <div class="flex items-center xl:justify-end">
+                      <p class="mr-4 flex items-center text-xl text-blue-500 font-heading font-medium tracking-tighter">
+                        <span class="mr-2 text-xs">$</span>
+                        <span>231.90</span>
+                      </p>
+                      <p class="relative flex items-center text-base text-gray-300 font-heading font-medium tracking-tighter">
+                        <span>$ 231.90</span>
+                        <span class="absolute left-1/2 transform -translate-x-1/2 h-px w-16 bg-darkBlueGray-400"></span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center">
+                  <div class="w-1/2 xl:w-6/12">
+                    <div class="flex items-center" x-data="{ color: 1 }">
+                      <h3 class="mr-4 font-heading font-medium tracking-tighter">Color:</h3>
+                      <div class="p-1 mr-1 max-w-max border border-gray-300 rounded-full" :class="color == 1 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 1" class="block w-4 h-4 bg-white border rounded-full" href="#"></a></div>
+                      <div class="p-1 mr-1 max-w-max border border-transparent rounded-full" :class="color == 2 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 2" class="block w-4 h-4 bg-gray-400 rounded-full" href="#"></a></div>
+                      <div class="p-1 mr-1 max-w-max border border-transparent rounded-full" :class="color == 3 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 3" class="block w-4 h-4 bg-darkBlueGray-400 rounded-full" href="#"></a></div>
+                      <div class="p-1 max-w-max border border-transparent rounded-full" :class="color == 4 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 4" class="block w-4 h-4 bg-yellow-400 rounded-full" href="#"></a></div>
+                    </div>
+                  </div>
+                  <div class="w-1/2 xl:w-2/12">
+                    <svg class="xl:mx-auto 2xl:mr-0 ml-auto text-gray-400 hover:text-gray-500 cursor-pointer" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_476_640)">
+                        <path d="M13.5003 26.2061L4.70164 16.9253C3.92908 16.1443 3.41913 15.1374 3.24404 14.0471C3.06896 12.9568 3.23761 11.8385 3.72612 10.8505V10.8505C4.09513 10.1046 4.63415 9.45803 5.29877 8.96406C5.96338 8.47008 6.73457 8.14284 7.54879 8.00931C8.36301 7.87578 9.19696 7.93978 9.98192 8.19603C10.7669 8.45228 11.4804 8.89345 12.0637 9.48319L13.5003 10.9358L14.9369 9.48319C15.5202 8.89345 16.2337 8.45228 17.0186 8.19603C17.8036 7.93978 18.6376 7.87578 19.4518 8.00931C20.266 8.14284 21.0372 8.47008 21.7018 8.96406C22.3664 9.45803 22.9054 10.1046 23.2745 10.8505V10.8505C23.763 11.8385 23.9316 12.9568 23.7565 14.0471C23.5814 15.1374 23.0715 16.1443 22.2989 16.9253L13.5003 26.2061Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </g>
+                      <defs><clipPath id="clip0_476_640"><rect width="27" height="27" fill="white"></rect></clipPath></defs>
+                    </svg>
+                  </div>
+                  <div class="mt-6 xl:mt-0 w-full xl:w-4/12">
+                    <div class="lg:mx-auto xl:mr-0 lg:max-w-max"><a class="block py-4 px-10 w-full text-lg leading-5 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Add to bag</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full mb-4">
+            <div class="xl:flex xl:items-center p-10 xl:pb-12 xl:px-14 xl:pt-16 bg-white rounded-3xl">
+              <div class="mb-8 xl:mb-0 xl:w-4/12 xl:pr-6">
+                <a href="#">
+                  <img class="mx-auto object-cover" src="uinel-assets/images/ecommerce-product-list/smartwatch-yellow.png" alt="">
+                </a>
+              </div>
+              <div class="xl:w-8/12">
+                <div class="xl:flex xl:justify-between xl:items-start mb-4 xl:mb-20">
+                  <div class="xl:pr-3 mb-6 xl:mb-0 xl:w-8/12">
+                    <a href="#">
+                      <p class="mb-4 text-xl leading-8 font-heading font-medium hover:underline">Xui Smartwatch YW</p>
+                      <p class="text-darkBlueGray-400">The nulla commodo, commodo eros a lor, tristique lectus lorem sad 128 GB silver.</p>
+                    </a>
+                  </div>
+                  <p class="flex items-center xl:justify-end xl:pl-3 xl:w-4/12 text-xl text-blue-500 font-heading font-medium tracking-tighter">
+                    <span class="mr-2 text-xs">$</span>
+                    <span>100.90</span>
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center">
+                  <div class="w-1/2 xl:w-6/12">
+                    <div class="flex items-center" x-data="{ color: 1 }">
+                      <h3 class="mr-4 font-heading font-medium tracking-tighter">Color:</h3>
+                      <div class="mr-2 p-1 max-w-max border border-gray-300 rounded-full" :class="color == 1 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 1" class="block w-4 h-4 bg-purple-400 rounded-full" href="#"></a></div>
+                      <div class="p-1 max-w-max border border-transparent rounded-full" :class="color == 2 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 2" class="block w-4 h-4 bg-yellow-400 rounded-full" href="#"></a></div>
+                    </div>
+                  </div>
+                  <div class="w-1/2 xl:w-2/12">
+                    <svg class="xl:mx-auto 2xl:mr-0 ml-auto text-gray-400 hover:text-gray-500 cursor-pointer" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_476_640)">
+                        <path d="M13.5003 26.2061L4.70164 16.9253C3.92908 16.1443 3.41913 15.1374 3.24404 14.0471C3.06896 12.9568 3.23761 11.8385 3.72612 10.8505V10.8505C4.09513 10.1046 4.63415 9.45803 5.29877 8.96406C5.96338 8.47008 6.73457 8.14284 7.54879 8.00931C8.36301 7.87578 9.19696 7.93978 9.98192 8.19603C10.7669 8.45228 11.4804 8.89345 12.0637 9.48319L13.5003 10.9358L14.9369 9.48319C15.5202 8.89345 16.2337 8.45228 17.0186 8.19603C17.8036 7.93978 18.6376 7.87578 19.4518 8.00931C20.266 8.14284 21.0372 8.47008 21.7018 8.96406C22.3664 9.45803 22.9054 10.1046 23.2745 10.8505V10.8505C23.763 11.8385 23.9316 12.9568 23.7565 14.0471C23.5814 15.1374 23.0715 16.1443 22.2989 16.9253L13.5003 26.2061Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </g>
+                      <defs><clipPath id="clip0_476_640"><rect width="27" height="27" fill="white"></rect></clipPath></defs>
+                    </svg>
+                  </div>
+                  <div class="mt-6 xl:mt-0 w-full xl:w-4/12">
+                    <div class="lg:mx-auto xl:mr-0 lg:max-w-max"><a class="block py-4 px-10 w-full text-lg leading-5 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Add to bag</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full mb-4">
+            <div class="xl:flex xl:items-center p-10 xl:pb-12 xl:px-14 xl:pt-16 bg-white rounded-3xl">
+              <div class="mb-8 xl:mb-0 xl:w-4/12 xl:pr-6">
+                <a href="#">
+                  <img class="mx-auto object-cover" src="uinel-assets/images/ecommerce-product-list/macbook-pro-17.png" alt="">
+                </a>
+              </div>
+              <div class="xl:w-8/12">
+                <div class="xl:flex xl:justify-between xl:items-start mb-4 xl:mb-20">
+                  <div class="xl:pr-3 mb-6 xl:mb-0 xl:w-8/12">
+                    <a href="#">
+                      <p class="mb-4 text-xl leading-8 font-heading font-medium hover:underline">MacBook Pro 17’’</p>
+                      <p class="text-darkBlueGray-400">The nulla commodo, commodo eros a lor, tristique lectus lorem sad 128 GB silver.</p>
+                    </a>
+                  </div>
+                  <p class="flex items-center xl:justify-end xl:pl-3 xl:w-4/12 text-xl text-blue-500 font-heading font-medium tracking-tighter">
+                    <span class="mr-2 text-xs">$</span>
+                    <span>1999.90</span>
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center">
+                  <div class="w-1/2 xl:w-6/12">
+                    <div class="flex items-center" x-data="{ color: 1 }">
+                      <h3 class="mr-4 font-heading font-medium tracking-tighter">Color:</h3>
+                      <div class="mr-2 max-w-max p-1 border border-gray-300 rounded-full" :class="color == 1 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 1" class="block w-4 h-4 bg-orange-400 rounded-full" href="#"></a></div>
+                      <div class="p-1 max-w-max border border-transparent rounded-full" :class="color == 2 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 2" class="block w-4 h-4 bg-gray-400 rounded-full" href="#"></a></div>
+                    </div>
+                  </div>
+                  <div class="w-1/2 xl:w-2/12">
+                    <svg class="xl:mx-auto 2xl:mr-0 ml-auto text-gray-400 hover:text-gray-500 cursor-pointer" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_476_640)">
+                        <path d="M13.5003 26.2061L4.70164 16.9253C3.92908 16.1443 3.41913 15.1374 3.24404 14.0471C3.06896 12.9568 3.23761 11.8385 3.72612 10.8505V10.8505C4.09513 10.1046 4.63415 9.45803 5.29877 8.96406C5.96338 8.47008 6.73457 8.14284 7.54879 8.00931C8.36301 7.87578 9.19696 7.93978 9.98192 8.19603C10.7669 8.45228 11.4804 8.89345 12.0637 9.48319L13.5003 10.9358L14.9369 9.48319C15.5202 8.89345 16.2337 8.45228 17.0186 8.19603C17.8036 7.93978 18.6376 7.87578 19.4518 8.00931C20.266 8.14284 21.0372 8.47008 21.7018 8.96406C22.3664 9.45803 22.9054 10.1046 23.2745 10.8505V10.8505C23.763 11.8385 23.9316 12.9568 23.7565 14.0471C23.5814 15.1374 23.0715 16.1443 22.2989 16.9253L13.5003 26.2061Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </g>
+                      <defs><clipPath id="clip0_476_640"><rect width="27" height="27" fill="white"></rect></clipPath></defs>
+                    </svg>
+                  </div>
+                  <div class="mt-6 xl:mt-0 w-full xl:w-4/12">
+                    <div class="lg:mx-auto xl:mr-0 lg:max-w-max"><a class="block py-4 px-10 w-full text-lg leading-5 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Add to bag</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div x-show="showContent" class="w-full mb-4">
+            <div class="xl:flex xl:items-center p-10 xl:pb-12 xl:px-14 xl:pt-16 bg-white rounded-3xl">
+              <div class="mb-8 xl:mb-0 xl:w-4/12 xl:pr-6">
+                <a href="#">
+                  <img class="mx-auto object-cover" src="uinel-assets/images/ecommerce-product-list/smartwatch-green.png" alt="">
+                </a>
+              </div>
+              <div class="xl:w-8/12">
+                <div class="xl:flex xl:justify-between xl:items-start mb-4 xl:mb-20">
+                  <div class="xl:pr-3 mb-6 xl:mb-0 xl:w-8/12">
+                    <a href="#">
+                      <p class="mb-4 text-xl leading-8 font-heading font-medium hover:underline">Smartwatch Uistore Homme Watch 19</p>
+                      <p class="text-darkBlueGray-400">The nulla commodo, commodo eros a lor, tristique lectus lorem sad 128 GB silver.</p>
+                    </a>
+                  </div>
+                  <p class="flex items-center xl:justify-end xl:pl-3 xl:w-4/12 text-xl text-blue-500 font-heading font-medium tracking-tighter">
+                    <span class="mr-2 text-xs">$</span>
+                    <span>99.99</span>
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center">
+                  <div class="w-1/2 xl:w-6/12">
+                    <div class="flex items-center" x-data="{ color: 1 }">
+                      <h3 class="mr-4 font-heading font-medium tracking-tighter">Color:</h3>
+                      <div class="mr-2 p-1 max-w-max border border-gray-300 rounded-full" :class="color == 1 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 1" class="block w-4 h-4 bg-white border rounded-full" href="#"></a></div>
+                      <div class="p-1 max-w-max border border-transparent rounded-full" :class="color == 2 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 2" class="block w-4 h-4 bg-gray-400 rounded-full" href="#"></a></div>
+                    </div>
+                  </div>
+                  <div class="w-1/2 xl:w-2/12">
+                    <svg class="xl:mx-auto 2xl:mr-0 ml-auto text-gray-400 hover:text-gray-500 cursor-pointer" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_476_640)">
+                        <path d="M13.5003 26.2061L4.70164 16.9253C3.92908 16.1443 3.41913 15.1374 3.24404 14.0471C3.06896 12.9568 3.23761 11.8385 3.72612 10.8505V10.8505C4.09513 10.1046 4.63415 9.45803 5.29877 8.96406C5.96338 8.47008 6.73457 8.14284 7.54879 8.00931C8.36301 7.87578 9.19696 7.93978 9.98192 8.19603C10.7669 8.45228 11.4804 8.89345 12.0637 9.48319L13.5003 10.9358L14.9369 9.48319C15.5202 8.89345 16.2337 8.45228 17.0186 8.19603C17.8036 7.93978 18.6376 7.87578 19.4518 8.00931C20.266 8.14284 21.0372 8.47008 21.7018 8.96406C22.3664 9.45803 22.9054 10.1046 23.2745 10.8505V10.8505C23.763 11.8385 23.9316 12.9568 23.7565 14.0471C23.5814 15.1374 23.0715 16.1443 22.2989 16.9253L13.5003 26.2061Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </g>
+                      <defs><clipPath id="clip0_476_640"><rect width="27" height="27" fill="white"></rect></clipPath></defs>
+                    </svg>
+                  </div>
+                  <div class="mt-6 xl:mt-0 w-full xl:w-4/12">
+                    <div class="lg:mx-auto xl:mr-0 lg:max-w-max"><a class="block py-4 px-10 w-full text-lg leading-5 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Add to bag</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div x-show="showContent" class="w-full mb-4">
+            <div class="xl:flex xl:items-center p-10 xl:pb-12 xl:px-14 xl:pt-16 bg-white rounded-3xl">
+              <div class="mb-8 xl:mb-0 xl:w-4/12 xl:pr-6">
+                <a href="#">
+                  <img class="mx-auto object-cover" src="uinel-assets/images/ecommerce-product-list/headphones-sony.png" alt="">
+                </a>
+              </div>
+              <div class="xl:w-8/12">
+                <div class="xl:flex xl:justify-between xl:items-start mb-4 xl:mb-20">
+                  <div class="xl:pr-3 mb-6 xl:mb-0 xl:w-8/12">
+                    <a href="#">
+                      <p class="mb-4 text-xl leading-8 font-heading font-medium hover:underline">Headphones SONY 1l X-O</p>
+                      <p class="text-darkBlueGray-400">The nulla commodo, commodo eros a lor, tristique lectus lorem sad 128 GB silver.</p>
+                    </a>
+                  </div>
+                  <p class="flex items-center xl:justify-end xl:pl-3 xl:w-4/12 text-xl text-blue-500 font-heading font-medium tracking-tighter">
+                    <span class="mr-2 text-xs">$</span>
+                    <span>44.90</span>
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center">
+                  <div class="w-1/2 xl:w-6/12">
+                    <div class="flex items-center" x-data="{ color: 1 }">
+                      <h3 class="mr-4 font-heading font-medium tracking-tighter">Color:</h3>
+                      <div class="mr-2 max-w-max border border-gray-300 p-1 rounded-full" :class="color == 1 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 1" class="block w-4 h-4 bg-white border rounded-full" href="#"></a></div>
+                      <div class="p-1 max-w-max border border-transparent rounded-full" :class="color == 2 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 2" class="block w-4 h-4 bg-gray-400 rounded-full" href="#"></a></div>
+                    </div>
+                  </div>
+                  <div class="w-1/2 xl:w-2/12">
+                    <svg class="xl:mx-auto 2xl:mr-0 ml-auto text-gray-400 hover:text-gray-500 cursor-pointer" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_476_640)">
+                        <path d="M13.5003 26.2061L4.70164 16.9253C3.92908 16.1443 3.41913 15.1374 3.24404 14.0471C3.06896 12.9568 3.23761 11.8385 3.72612 10.8505V10.8505C4.09513 10.1046 4.63415 9.45803 5.29877 8.96406C5.96338 8.47008 6.73457 8.14284 7.54879 8.00931C8.36301 7.87578 9.19696 7.93978 9.98192 8.19603C10.7669 8.45228 11.4804 8.89345 12.0637 9.48319L13.5003 10.9358L14.9369 9.48319C15.5202 8.89345 16.2337 8.45228 17.0186 8.19603C17.8036 7.93978 18.6376 7.87578 19.4518 8.00931C20.266 8.14284 21.0372 8.47008 21.7018 8.96406C22.3664 9.45803 22.9054 10.1046 23.2745 10.8505V10.8505C23.763 11.8385 23.9316 12.9568 23.7565 14.0471C23.5814 15.1374 23.0715 16.1443 22.2989 16.9253L13.5003 26.2061Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </g>
+                      <defs><clipPath id="clip0_476_640"><rect width="27" height="27" fill="white"></rect></clipPath></defs>
+                    </svg>
+                  </div>
+                  <div class="mt-6 xl:mt-0 w-full xl:w-4/12">
+                    <div class="lg:mx-auto xl:mr-0 lg:max-w-max"><a class="block py-4 px-10 w-full text-lg leading-5 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Add to bag</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div x-show="showContent" class="w-full">
+            <div class="xl:flex xl:items-center p-10 xl:pb-12 xl:px-14 xl:pt-16 bg-white rounded-3xl">
+              <div class="mb-8 xl:mb-0 xl:w-4/12 xl:pr-6">
+                <a href="#">
+                  <img class="mx-auto object-cover" src="uinel-assets/images/ecommerce-product-list/iphone-12-pro.png" alt="">
+                </a>
+              </div>
+              <div class="xl:w-8/12">
+                <div class="xl:flex sm:justify-between xl:items-start mb-4 xl:mb-20">
+                  <div class="xl:pr-3 mb-6 xl:mb-0 xl:w-8/12">
+                    <a href="#">
+                      <p class="mb-4 text-xl leading-8 font-heading font-medium hover:underline">Apple iPhone 12 Pro (128GB) Silver</p>
+                      <p class="text-darkBlueGray-400">The nulla commodo, commodo eros a lor, tristique lectus lorem sad 128 GB silver.</p>
+                    </a>
+                  </div>
+                  <div class="xl:pl-3 xl:w-4/12">
+                    <div class="flex items-center xl:justify-end">
+                      <p class="mr-4 flex items-center text-xl text-blue-500 font-heading font-medium tracking-tighter">
+                        <span class="mr-2 text-xs">$</span>
+                        <span>231.90</span>
+                      </p>
+                      <p class="relative flex items-center text-base text-gray-300 font-heading font-medium tracking-tighter">
+                        <span>$ 231.90</span>
+                        <span class="absolute left-1/2 transform -translate-x-1/2 h-px w-16 bg-darkBlueGray-400"></span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center">
+                  <div class="w-1/2 xl:w-6/12">
+                    <div class="flex items-center" x-data="{ color: 1 }">
+                      <h3 class="mr-4 font-heading font-medium tracking-tighter">Color:</h3>
+                      <div class="p-1 mr-1 max-w-max border border-gray-300 rounded-full" :class="color == 1 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 1" class="block w-4 h-4 bg-white border rounded-full" href="#"></a></div>
+                      <div class="p-1 mr-1 max-w-max border border-transparent rounded-full" :class="color == 2 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 2" class="block w-4 h-4 bg-gray-400 rounded-full" href="#"></a></div>
+                      <div class="p-1 mr-1 max-w-max border border-transparent rounded-full" :class="color == 3 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 3" class="block w-4 h-4 bg-darkBlueGray-400 rounded-full" href="#"></a></div>
+                      <div class="p-1 max-w-max border border-transparent rounded-full" :class="color == 4 ? 'border-gray-300' : 'border-opacity-0'"><a x-on:click.prevent="color = 4" class="block w-4 h-4 bg-yellow-400 rounded-full" href="#"></a></div>
+                    </div>
+                  </div>
+                  <div class="w-1/2 xl:w-2/12">
+                    <svg class="xl:mx-auto 2xl:mr-0 ml-auto text-gray-400 hover:text-gray-500 cursor-pointer" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_476_640)">
+                        <path d="M13.5003 26.2061L4.70164 16.9253C3.92908 16.1443 3.41913 15.1374 3.24404 14.0471C3.06896 12.9568 3.23761 11.8385 3.72612 10.8505V10.8505C4.09513 10.1046 4.63415 9.45803 5.29877 8.96406C5.96338 8.47008 6.73457 8.14284 7.54879 8.00931C8.36301 7.87578 9.19696 7.93978 9.98192 8.19603C10.7669 8.45228 11.4804 8.89345 12.0637 9.48319L13.5003 10.9358L14.9369 9.48319C15.5202 8.89345 16.2337 8.45228 17.0186 8.19603C17.8036 7.93978 18.6376 7.87578 19.4518 8.00931C20.266 8.14284 21.0372 8.47008 21.7018 8.96406C22.3664 9.45803 22.9054 10.1046 23.2745 10.8505V10.8505C23.763 11.8385 23.9316 12.9568 23.7565 14.0471C23.5814 15.1374 23.0715 16.1443 22.2989 16.9253L13.5003 26.2061Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </g>
+                      <defs><clipPath id="clip0_476_640"><rect width="27" height="27" fill="white"></rect></clipPath></defs>
+                    </svg>
+                  </div>
+                  <div class="mt-6 xl:mt-0 w-full xl:w-4/12">
+                    <div class="lg:mx-auto xl:mr-0 lg:max-w-max"><a class="block py-4 px-10 w-full text-lg leading-5 text-white font-medium tracking-tighter font-heading text-center bg-blue-500 hover:bg-blue-600 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">Add to bag</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      </div>
+      <div class="sm:mx-auto sm:w-96"><a x-on:click.prevent="showContent = true" :class="{'hidden': showContent}" class="block py-5 px-10 w-full text-xl leading-6 text-body font-medium tracking-tighter font-heading text-center bg-white hover:bg-gray-50 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 rounded-xl" href="#">More products</a></div>
+    </div>
+  </div>
+</section>

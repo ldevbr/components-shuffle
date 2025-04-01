@@ -1,0 +1,26 @@
+<section class="py-20 bg-blueGray-800">
+  <div class="container px-4 mx-auto">
+    <div class="flex flex-wrap justify-center items-center -mx-3">
+      <div class="w-full lg:w-1/2 px-3 mb-8 text-center lg:text-left">
+        <h2 class="text-3xl mb-4 lg:text-4xl text-white font-bold font-heading">
+          <span>Lorem ipsum</span>
+          <span class="text-blue-600">dolor sit</span>
+          <span>amet, consectetur adipiscing.</span>
+        </h2>
+        <p class="text-blueGray-500">Integer felis tellus, rhoncus ac pulvinar vitae.</p>
+      </div>
+      <div class="w-full lg:w-1/2 px-3">
+        <div class="flex flex-wrap max-w-lg mx-auto">
+          <div class="flex w-full md:w-2/3 px-3 mb-3 md:mb-0 md:mr-6 bg-blueGray-800 border border-blueGray-500 rounded">
+            <svg class="h-6 w-6 my-auto text-blueGray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+              <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+            </svg>
+            <input class="w-full pl-3 px-3 py-4 text-xs text-white placeholder-white font-semibold bg-blueGray-800 outline-none" type="text" placeholder="Type your e-mail">
+          </div>
+          <button class="w-full md:w-auto py-4 px-8 text-xs text-white font-semibold leading-none bg-blue-600 hover:bg-blue-700 rounded" type="submit">Sign Up</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

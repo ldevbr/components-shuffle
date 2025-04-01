@@ -1,0 +1,26 @@
+<section class="py-26 bg-orange-200">
+  <div class="container px-4 mx-auto">
+    <div class="flex flex-wrap -mx-2 -mb-8">
+      <div class="w-full md:w-1/2 px-4 mb-8">
+        <div class="h-full py-12 px-6 md:px-12 bg-white border-3 border-indigo-900 rounded-2xl shadow-md">
+          <div class="h-full flex flex-col text-center">
+            <h3 class="text-xl md:text-2xl font-extrabold leading-8 mb-auto">“The best solution for anyone who wants to work a flexible schedule but still earn a full-time income.”</h3>
+            <img class="block max-w-max h-18 mt-12 mb-2 mx-auto" src="nigodo-assets/testimonials/avatar-men.png" alt="">
+            <h4 class="md:text-xl font-extrabold">Macauley Herring</h4>
+            <span class="text-orange-400 font-bold">CEO &amp; Founder at Nigodo</span>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 px-4 mb-8">
+        <div class="h-full py-12 px-6 md:px-12 bg-white border-3 border-indigo-900 rounded-2xl shadow-md">
+          <div class="h-full flex flex-col text-center">
+            <h3 class="text-xl md:text-2xl font-extrabold leading-8 mb-auto">“You won't regret it. We've seen amazing results already. Thanks guys, keep up the good work!”</h3>
+            <img class="block max-w-max h-18 mt-12 mb-2 mx-auto" src="nigodo-assets/testimonials/avatar-men-2.png" alt="">
+            <h4 class="md:text-xl font-extrabold">Ivan Mathews</h4>
+            <span class="text-orange-400 font-bold">CTO at Nigodo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
