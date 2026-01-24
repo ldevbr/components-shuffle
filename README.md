@@ -1,231 +1,135 @@
-# 🎨 Flex Components Laravel
+# Flex Components - Laravel + Filament Page Builder
 
-> Transforme componentes Tailwind CSS em um sistema modular para Laravel + Filament PHP
+Sistema de componentes Tailwind CSS transformados em Page Builder para Laravel + Filament PHP com **estrutura polimórfica escalável**.
 
-Sistema completo de componentes reutilizáveis do tema **Flex**, permitindo que usuários customizem textos, cores, imagens e gerem sites dinamicamente através do Filament PHP.
+## 🎯 Visão Geral
 
----
+Este projeto transforma componentes Tailwind CSS do tema **Flex** em um sistema completo de Page Builder usando:
+- **Laravel** - Framework PHP
+- **Filament PHP** - Admin Panel com Builder
+- **Blade Components** - Componentes reutilizáveis
+- **Estrutura Polimórfica** - Escalável para milhares de componentes
 
 ## ✨ Características
 
-- 🎨 **404 Componentes** do tema Flex (em desenvolvimento)
-- 🔧 **Totalmente Customizável** via Filament Admin
-- 📦 **Componentes Blade** reutilizáveis
-- 💾 **Persistência em Banco** com migrations
-- 🎯 **Estrutura Modular** para adicionar novos temas
-- 📱 **Responsivo** e otimizado para mobile
-- ⚡ **Alpine.js** integrado para interatividade
-- 🎭 **30 Seções** diferentes (navbar, header, footer, etc)
+✅ **Estrutura Polimórfica** - Uma única tabela para todos os componentes  
+✅ **15 Componentes MVP** - Navbar, Header, Footer, Features, Pricing, etc  
+✅ **Filament Builder** - Interface drag-and-drop para criar páginas  
+✅ **Totalmente Customizável** - Todos os campos editáveis via admin  
+✅ **SEO Otimizado** - Meta tags, slugs amigáveis  
+✅ **Responsivo** - Mobile-first design  
+✅ **Alpine.js** - Interatividade sem JavaScript complexo  
 
----
+## 📦 Componentes Disponíveis (15/404)
 
-## 📦 Componentes Disponíveis (MVP)
+- ✅ Navbar One, Navigation One
+- ✅ Headers One
+- ✅ Features One, Pricing One, Testimonials One
+- ✅ Blog One, Stats One, Cards One, Team One
+- ✅ Contact One, Newsletter One
+- ✅ FAQ One, Call to Action One
+- ✅ Footer One
 
-### ✅ Navbar
-- **navbar-one**: Breadcrumb navbar com ícone e navegação
+## 🗄️ Estrutura do Banco (Polimórfica)
 
-### ✅ Headers
-- **headers-one**: Header completo com navbar, hero section e imagem
-
-### ✅ Footer
-- **footer-one**: Footer simples com logo, links e copyright
-
-### ✅ Call to Action
-- **call-to-action-one**: CTA centralizado com título e botão
-
----
-
-## 🚀 Início Rápido
-
-### Instalação
-
-```bash
-# 1. Copiar componentes para seu projeto Laravel
-cp -r resources/views/components/flex seu-projeto/resources/views/components/
-cp -r app/Filament/Blocks/Flex seu-projeto/app/Filament/Blocks/
-cp database/migrations/* seu-projeto/database/migrations/
-
-# 2. Executar migrations
-php artisan migrate
-
-# 3. Compilar assets
-npm run build
-```
-
-### Uso Básico
-
-```blade
-<!-- Em qualquer view Blade -->
-<x-flex.navbar.navbar-one 
-    pageHeading="Minha Página"
-    :breadcrumbs="[
-        ['label' => 'Home', 'url' => '/', 'icon' => true],
-        ['label' => 'Produtos', 'url' => '/produtos'],
-    ]"
-/>
-
-<x-flex.headers.headers-one 
-    heading="Bem-vindo ao meu site"
-    description="Descrição customizada"
-    ctaPrimaryText="Começar Agora"
-/>
-
-<x-flex.footer.footer-one 
-    copyrightText="© 2026 Minha Empresa"
-/>
-```
-
-### Com Filament Admin
+### UMA ÚNICA MIGRATION!
 
 ```php
-use App\Filament\Blocks\Flex\Navbar\NavbarOneBlock;
-use App\Filament\Blocks\Flex\Headers\HeadersOneBlock;
-
-Builder::make('blocks')
-    ->blocks([
-        NavbarOneBlock::make(),
-        HeadersOneBlock::make(),
-    ])
-    ->collapsible()
-    ->cloneable()
+Schema::create('pages', function (Blueprint $table) {
+    $table->id();
+    $table->string('title');
+    $table->string('slug')->unique();
+    $table->json('blocks');  // ← TODOS os componentes aqui!
+    $table->boolean('is_published');
+    $table->timestamps();
+});
 ```
 
----
+### Exemplo de Dados
 
-## 📁 Estrutura do Projeto
-
-```
-flex-components-laravel/
-├── resources/views/components/flex/    # Componentes Blade
-│   ├── navbar/
-│   ├── headers/
-│   ├── footer/
-│   └── ...
-├── app/Filament/Blocks/Flex/           # Blocks do Filament
-│   ├── Navbar/
-│   ├── Headers/
-│   ├── Footer/
-│   └── ...
-├── database/migrations/                 # Migrations
-├── docs/                                # Documentação
-│   ├── ESTRUTURA.md
-│   ├── INSTALACAO.md
-│   └── EXEMPLOS_USO.md
-└── TODO.md                              # Controle de progresso
+```json
+{
+  "blocks": [
+    {
+      "type": "flex_navbar_one",
+      "data": {"pageHeading": "Home", "breadcrumbs": [...]}
+    },
+    {
+      "type": "flex_headers_one",
+      "data": {"heading": "Bem-vindo", "description": "..."}
+    }
+  ]
+}
 ```
 
----
+## 🚀 Instalação
+
+```bash
+# 1. Clone
+git clone https://github.com/ldevbr/components-shuffle.git
+cd components-shuffle
+
+# 2. Instale dependências
+composer install
+
+# 3. Configure .env e banco de dados
+
+# 4. Execute migration (apenas 1!)
+php artisan migrate
+
+# 5. Crie usuário admin
+php artisan make:filament-user
+
+# 6. Inicie servidor
+php artisan serve
+```
+
+Acesse:
+- **Admin**: http://localhost:8000/admin
+- **Frontend**: http://localhost:8000/pages
+
+## 📝 Como Usar
+
+### No Admin Filament
+
+1. Acesse `/admin` → **Páginas** → **Criar**
+2. Preencha título e slug
+3. Na aba **Blocos**, adicione componentes
+4. Arraste para reordenar
+5. Publique!
+
+### Direto no Blade
+
+```blade
+<x-flex.navbar.navbar-one 
+    pageHeading="Minha Página"
+    :breadcrumbs="[...]"
+/>
+```
+
+## 🎨 Adicionar Novos Componentes
+
+**SEM MIGRATIONS!** Apenas:
+
+1. Crie Blade Component
+2. Crie Filament Block
+3. Registre no `PageResource`
+4. Adicione ao mapeamento em `show.blade.php`
+
+**Pronto!** 🎉
+
+## 📊 Progresso
+
+- **Componentes**: 15/404 (3.7%)
+- **Migrations**: 1 (polimórfica)
+- **Tabelas**: 1
 
 ## 📚 Documentação
 
-- **[Guia de Instalação](docs/INSTALACAO.md)** - Instalação completa passo a passo
-- **[Estrutura do Projeto](docs/ESTRUTURA.md)** - Arquitetura e padrões
-- **[Exemplos de Uso](docs/EXEMPLOS_USO.md)** - Casos de uso práticos
-- **[TODO](TODO.md)** - Componentes processados e pendentes
-
----
-
-## 🎯 Roadmap
-
-### Fase 1: MVP (Atual)
-- [x] Estrutura base do projeto
-- [x] 4 componentes principais
-- [x] Documentação completa
-- [ ] 15 componentes essenciais
-
-### Fase 2: Expansão
-- [ ] Completar todos os 404 componentes do Flex
-- [ ] Sistema de Page Builder visual
-- [ ] Preview em tempo real
-- [ ] Exportação de sites estáticos
-
-### Fase 3: Novos Temas
-- [ ] Tema Asitra
-- [ ] Tema Modern
-- [ ] Tema Corporate
-- [ ] Sistema de temas customizados
-
----
-
-## 🛠️ Tecnologias
-
-- **Laravel** 10.x
-- **Filament PHP** 3.x
-- **Tailwind CSS** 3.x
-- **Alpine.js** 3.x
-- **PHP** 8.1+
-
----
-
-## 📊 Estatísticas
-
-- **Total de Seções**: 30
-- **Total de Componentes**: 404
-- **Componentes Processados**: 4
-- **Progresso**: 1%
-
-### Seções Principais
-
-| Seção | Total | Status |
-|-------|-------|--------|
-| Navbar | 40 | ⏳ 1/40 |
-| Headers | 36 | ⏳ 1/36 |
-| Navigation | 38 | ⏳ 0/38 |
-| Footer | 10 | ⏳ 1/10 |
-| Features | 16 | ⏳ 0/16 |
-| Pricing | 8 | ⏳ 0/8 |
-| Testimonials | 8 | ⏳ 0/8 |
-| Call to Action | 8 | ⏳ 1/8 |
-| Blog | 14 | ⏳ 0/14 |
-| Contact | 8 | ⏳ 0/8 |
-| FAQ | 10 | ⏳ 0/10 |
-| Team | 10 | ⏳ 0/10 |
-| Stats | 28 | ⏳ 0/28 |
-| Cards | 40 | ⏳ 0/40 |
-| Newsletter | 8 | ⏳ 0/8 |
-
----
-
-## 🤝 Contribuindo
-
-Este é um projeto em desenvolvimento ativo. Para adicionar novos componentes:
-
-1. Escolha um componente do tema original
-2. Crie o Blade Component com props dinâmicas
-3. Crie o Filament Block com formulário
-4. Crie a Migration para persistência
-5. Atualize o TODO.md
-6. Teste o componente
-
-Veja [ESTRUTURA.md](docs/ESTRUTURA.md) para mais detalhes.
-
----
-
-## 📝 Licença
-
-Este projeto é fornecido como está para uso em seus projetos Laravel.
-
----
-
-## 🔗 Links Úteis
-
-- [Laravel Documentation](https://laravel.com/docs)
-- [Filament PHP Documentation](https://filamentphp.com)
-- [Tailwind CSS Documentation](https://tailwindcss.com)
-- [Alpine.js Documentation](https://alpinejs.dev)
-
----
-
-## 📧 Suporte
-
-Para dúvidas ou problemas:
-
-1. Consulte a documentação em `/docs`
-2. Verifique o `TODO.md` para componentes disponíveis
-3. Veja exemplos de uso em `docs/EXEMPLOS_USO.md`
+- [Estrutura](docs/ESTRUTURA.md)
+- [Instalação](docs/INSTALACAO.md)
+- [Exemplos](docs/EXEMPLOS_USO.md)
 
 ---
 
 **Desenvolvido com ❤️ para a comunidade Laravel**
-
-**Última atualização**: 23/01/2026 | **Versão**: 0.1.0 (MVP)
